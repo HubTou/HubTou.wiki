@@ -22,5 +22,11 @@ mindmap
 ```
 
 Je cherche encore comment faire les choses suivantes : 
-* liens dans les branches et feuilles
-* icones dans les branches et feuilles (catalogue d'[icones](https://fontawesome.com/v5/search?o=r&m=free))
+* Mettre des liens dans les branches et feuilles
+* Réussir à afficher des icones dans les branches et feuilles (on voit que ça ne fonctionne pas dans l'exemple ci-dessus, ce qui est dommage car il y en a un [catalogue](https://fontawesome.com/v5/search?o=r&m=free) plutôt sympathique)
+
+## Test rendu nuage de tags
+
+Aucune des "solutions" suggérées par IA génératives ne fonctionne à date, du moins dans l'environnement GitHub qui m'intéresse.
+
+Il faut que je fasse plus d'essais à l'occasion...
