@@ -2,5 +2,5 @@ This is a kind of blog stub, made from musings on random subjects, beginnings of
 
 A big part of them will probably be written in French. Use your favourite AI or browser for translation if it seems interesting to you...
 
-* 2024-08-31 - [Politiques publiques sur les systèmes d'information et le numérique]()
+* 2024-08-31 - [Politiques publiques sur les systèmes d'information et le numérique](https://github.com/HubTou/HubTou/wiki/Politiques-publiques-sur-les-syst%C3%A8mes-d'information-et-le-num%C3%A9rique)
 * 2024-08-29 - [Intégration de graphiques dans une page Markdown avec Mermaid](https://github.com/HubTou/HubTou/wiki/Int%C3%A9gration-de-graphiques-dans-une-page-Markdown-avec-Mermaid)
