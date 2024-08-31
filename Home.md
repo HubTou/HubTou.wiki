@@ -1,1 +1,9 @@
-Welcome to the HubTou wiki!
+# Random things
+This is a kind of blog stub, made from musings on random subjects, beginnings of articles, drafts of future software repositories, etc.
+
+A big part of them will probably be written in French. Use your favourite AI or browser for translation if it seems interesting to you...
+
+Use the [Discussions](https://github.com/HubTou/HubTou/discussions) link above to if you want to add your wisdom and insights to those contents.
+
+* 2024-08-31 - [Politiques publiques sur les systèmes d'information et le numérique](https://github.com/HubTou/HubTou/wiki/Politiques-publiques-sur-les-syst%C3%A8mes-d'information-et-le-num%C3%A9rique)
+* 2024-08-29 - [Intégration de graphiques dans une page Markdown avec Mermaid](https://github.com/HubTou/HubTou/wiki/Int%C3%A9gration-de-graphiques-dans-une-page-Markdown-avec-Mermaid)
