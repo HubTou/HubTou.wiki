@@ -8,4 +8,10 @@ Il y a eu enfin un [article sur la souveraineté numérique sur LinuxFr](https:/
 
 Du coup, je me suis dit qu'il pourrait être intéressant d'en explorer les thématiques et peut-être de proposer un jour un "Programme Informatique et Numérique Pour Tous" où chacun pourrait venir piocher des propositions, en s'appuyant éventuellement sur un site comme GitHub pour un effort collaboratif, non partisan.
 
-Bon, ça fait un projet de plus dans ma (trop) longue liste de projets en cours, mais je compléterai ce début d'article ou je lancerai un dépôt dédié si je trouve un peu de temps pour travailler tout ça...
+Bon, ça ferait un projet de plus dans ma (trop) longue liste de projets en cours, mais je compléterai ce début d'article ou je lancerai un dépôt dédié si je trouve un peu de temps pour travailler tout ça...
+
+---
+
+Quelques posts LinkedIn autour du sujet :
+* [L'enseignement de l'informatique au lycée, en France, est un échec](https://www.linkedin.com/feed/update/urn:li:activity:7117745225413840896/)
+* [La place du numérique dans le gouvernement Barnier](https://www.linkedin.com/feed/update/urn:li:ugcPost:7243558278830469120/?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7243558278830469120%2C7243676256989249537%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287243676256989249537%2Curn%3Ali%3AugcPost%3A7243558278830469120%29)
