@@ -12,6 +12,14 @@ Bon, ça ferait un projet de plus dans ma (trop) longue liste de projets en cour
 
 ---
 
+Mise à jour :
+* J'ai finalement ouvert ce [dépôt dédié](https://github.com/HubTou/ProgNum)
+* J'ai commancé par le [volet secteur public](https://github.com/HubTou/ProgNum/tree/main/public)
+* Mon allocation de moyens (temps) pour ce projet va être assez faible... C'est un peut-être un projet de plus pour ma future (éventuelle !) retraite :-)
+* En attendant, cela va me servir à ranger quelques idées et informations
+
+---
+
 Quelques uns de mes posts LinkedIn autour du sujet :
 * [L'enseignement de l'informatique au lycée, en France, est un échec](https://www.linkedin.com/feed/update/urn:li:activity:7117745225413840896/)
 * [La place du numérique dans le gouvernement Barnier](https://www.linkedin.com/feed/update/urn:li:ugcPost:7243558278830469120/?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7243558278830469120%2C7243676256989249537%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287243676256989249537%2Curn%3Ali%3AugcPost%3A7243558278830469120%29)
