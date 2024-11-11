@@ -72,8 +72,15 @@ Le générateur dit "v7" (c'est un nom, pas un numéro de version => ça n'impli
 
 Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) ont l'air plus réalistes et il faut que je les essaie.
 
-Mais le principal hic est de ne pas pouvoir contrôler nativement la génération du terrain en fonction de la carte pré-établie de votre monde médiéval-fantastique préféré : [Terre du Milieu](http://lotrproject.com/map/#zoom=3&lat=-1701.5&lon=1500&layers=BTTTTTTTT), monde de [Greyhawk](https://www.aidedd.org/atlas/index.php?map=G), etc.
+Mais le principal hic est que les biomes sont répartis par affinité en fonction de critères de chaleur et d'humidité, plutôt qu'en fonction de la carte pré-établie de votre monde médiéval-fantastique préféré : [Terre du Milieu](http://lotrproject.com/map/#zoom=3&lat=-1701.5&lon=1500&layers=BTTTTTTTT), monde de [Greyhawk](https://www.aidedd.org/atlas/index.php?map=G), etc.
 
 #### La génération de cartes (mapgen) en lua
+Minetest, ici aussi, prévoit que l'on puisse proposer ses propres générateurs de cartes, dits *mapgens*.
+
+La [base de données de contenus Minetest](https://content.luanti.org/) en donne plusieurs exemples :
+* [Example Lua mapgen](https://content.luanti.org/packages/ROllerozxa/lvm_example/),
+* [Biome generator for Lua mapgens](https://content.luanti.org/packages/Gael%20de%20Sailly/biomegen/) - car les biomes standards ne sont plus utilisables dès que l'on utilise un *mapgen* spécifique,
+* [Valleys Mapgen](https://content.luanti.org/packages/Gael%20de%20Sailly/valleys_mapgen/),
+* [Mapgen with Rivers](https://content.luanti.org/packages/Gael%20de%20Sailly/mapgen_rivers/).
 
 #### La génération de cartes d'après un plan
