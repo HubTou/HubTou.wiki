@@ -22,6 +22,11 @@ Il n'est peut-être pas nécessaire de faire un jeu à part entière dérivé de
 J'ai commencé par écrire un mod permettant d'afficher la position du joueur en cas de mort.
 Ca existait déjà, mais c'est un problème qui me concernait en tant que joueur (surtout quand on meurt souvent et qu'on doit rapidement retourner sur les lieux pour récupérer son matériel avant qu'il ne disparaisse) et qui est suffisamment simple pour servir de premier projet.
 
+J'ai profité de l'occasion pour expérimenter certains mécanismes indispensables :
+* la modularité du code
+* la traduction des chaînes de caractères affichées dans plusieurs langues
+* la [gestion des configurations](https://github.com/minetest/minetest/blob/master/builtin/settingtypes.txt) par l'interface utilisateur directement prévue dans Minetest !
+
 #### Assistance par IA générative
 J'ai pu assez rapidement aboutir à quelque chose de fonctionnel, d'autant que j'ai pas mal expérimenté l'IA générative de Google, [Gemini](https://gemini.google.com/app), pour assister le processus de codage, plutôt que des recherches générales sur moteurs de recherche et sites de développeurs type [Stack Overflow](https://stackoverflow.com/) comme je le faisais avant.
 
