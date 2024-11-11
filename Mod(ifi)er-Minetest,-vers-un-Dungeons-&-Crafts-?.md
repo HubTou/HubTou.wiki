@@ -16,8 +16,31 @@ A un moment, il faudra sûrement envisager un fork de VoxeLibre pour modifier ce
 * absurdités telles que les armures en diamants à retirer
 * ...
 
-Il n'est peut-être pas nécessaire de faire un jeu à part entière dérivé de VoxeLibre, mais de se contenter de proposer un modpack fonctionnant par dessus, mais je ne suis pas encore assez avancé pour le savoir...
+Il n'est peut-être pas nécessaire de faire un jeu à part entière dérivé de VoxeLibre, mais de se contenter de proposer un modpack fonctionnant par dessus.  Je ne suis pas encore assez avancé pour le savoir...
 
 ## Premiers pas en Lua et en modding Minetest
+J'ai commencé par écrire un mod permettant d'afficher la position du joueur en cas de mort.
+Ca existait déjà, mais c'est un problème qui me concernait en tant que joueur (surtout quand on meurt souvent et qu'on doit rapidement retourner sur les lieux pour récupérer son matériel avant qu'il ne disparaisse) et qui est suffisamment simple pour servir de premier projet.
+
+#### Assistance par IA générative
+J'ai pu assez rapidement aboutir à quelque chose de fonctionnel, d'autant que j'ai pas mal expérimenté l'IA générative de Google, [Gemini](https://gemini.google.com/app), pour assister le processus de codage, plutôt que des recherches générales sur moteurs de recherche et sites de développeurs type [Stack Overflow](https://stackoverflow.com/) comme je le faisais avant.
+
+J'ai été bluffé par ce qu'un outil de ce type peut dire d'un sujet ultra niche tel que le codage de mods, qui plus est pour un jeu "marginal" tel que Minetest et dans un langage encore assez confidentiel tel que Lua (au [22ème rang sur GitHub au premier trimestre 2024](https://innovationgraph.github.com/global-metrics/programming-languages)).
+
+Toutefois, quand on lui demande des exemples d'utilisation de certaines fonctions de l'API de modding Minetest, ou de certaines structures de données, l'outil essaie systématiquement de répondre au lieu de dire qu'il ne sait pas, et produit des choses farfelues...
+
+L'expérience est quand même plutôt concluante, bien que le code proposé soit rarement directement opérationnel :-)
+
+#### Le langage Lua
+L'apprentissage de [Lua](https://fr.wikipedia.org/wiki/Lua) est assez rapide car ce langage, prévu pour être embarqué dans d'autres applications, est volontairement dépouillé... Après Python, ça fait bizarre de revenir à un langage où chaque bloc de code doit être terminé par une directive *end*. J'ai eu  l'impression de revenir à la programmation Pascal du milieu des années 80 !
+
+Quelques liens intéressants : 
+* le livre [Programming in Lua](https://www.lua.org/pil/contents.html), le PIL, disponible gracieusement dans sa première édition, celles plus récentes étant commercialisées.
+* le [manuel de référence de la version 5.4](https://www.lua.org/manual/5.4/) (la dernière disponible), avec notamment la description de ce qui existe dans la [bibliothèque standard](https://www.lua.org/manual/5.4/manual.html#6).
+* un [site de tutoriels](https://www.tutorialspoint.com/lua/index.htm) plutôt clairs
+
+#### Mods côté serveur ou côté client
+In fine, je n'ai pas encore publié ce premier mod sur GitHub, ni sur la [base de données de contenus Minetest](https://content.luanti.org/) car je l'ai fait et testé sur une partie hébergée en local, et que les choses sont différentes quand on joue sur des serveurs, ce qui est quand même beaucoup plus intéressant.
+
 
 ## Les biomes et leur génération
