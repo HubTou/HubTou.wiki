@@ -72,3 +72,4 @@ Le générateur dit "v7" (c'est un nom, pas un numéro de version => ça n'impli
 
 Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) ont l'air plus réalistes et il faut que je les essaie.
 
+Mais le principal hic est de ne pas pouvoir contrôler nativement la génération du terrain en fonction de la carte pré-établie de votre monde médiéval-fantastique préféré : [Terre du Milieu](http://lotrproject.com/map/#zoom=3&lat=-1701.5&lon=1500&layers=BTTTTTTTT), monde de [Greyhawk](https://www.aidedd.org/atlas/index.php?map=G), etc.
