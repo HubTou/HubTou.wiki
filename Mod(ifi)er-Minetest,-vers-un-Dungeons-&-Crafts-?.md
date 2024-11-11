@@ -25,7 +25,7 @@ Ca existait déjà, mais c'est un problème qui me concernait en tant que joueur
 J'ai tout de même profité de l'occasion pour expérimenter certains mécanismes indispensables sur des projets plus importants :
 * la modularité du code,
 * la traduction des chaînes de caractères affichées dans plusieurs langues,
-* la [gestion des configurations](https://github.com/minetest/minetest/blob/master/builtin/settingtypes.txt) par l'interface utilisateur directement prévue dans Minetest !
+* la [gestion des configurations](https://github.com/minetest/minetest/blob/master/builtin/settingtypes.txt) par l'interface utilisateur, qui est directement prévue dans Minetest !
 
 #### Assistance par IA générative
 J'ai pu assez rapidement aboutir à quelque chose de fonctionnel, d'autant que j'ai pas mal expérimenté l'IA générative de Google, [Gemini](https://gemini.google.com/app), pour assister le processus de codage, plutôt que des recherches générales sur moteurs de recherche et sites de développeurs type [Stack Overflow](https://stackoverflow.com/) comme je le faisais avant.
@@ -63,4 +63,12 @@ Le forum Minetest a une [section dédiée aux mods côté clients](https://forum
 
 Il y a enfin un exemple de mod côté client, le [mod preview](https://github.com/minetest/minetest/tree/master/clientmods/preview), dans le code source de Minetest. Pour l'instant c'est apparemment ce qui tient lieu de documentation de l'API...
 
-## Les biomes et leur génération
+## La génération de cartes et les biomes associés
+Minetest a une chouette [API pour la génération du terrain et des biotopes associés](https://rubenwardy.com/minetest_modding_book/en/advmap/biomesdeco.html) (appelés "biomes" dans Minecraft et Minetest), mais les mécanismes disponibles ont quelques inconvénients pour le projet envisagé.
+
+Il y a néanmoins un choix de [générateurs de terrains](https://wiki.minetest.net/Map_generator) et de [biomes](https://wiki.minetest.net/Biomes) assez large, avec [pas mal d'options](https://wiki.minetest.net/Map_generator_features) disponibles.
+
+Le générateur dit "v7" (c'est un nom, pas un numéro de version => ça n'implique pas qu'il est meilleur que les autres disponibles) qui est aujourd'hui celui par défaut dans Minetest a notamment l'inconvénient de générer des montagnes irréalistes (avec un look franchement venu d'un autre monde), quelques îles flottantes même quand on ne sélectionne pas l'option ad-hoc, et pas mal de falaises parfaitement droites.
+
+Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) ont l'air plus réalistes et il faut que je les essaie.
+
