@@ -1,4 +1,4 @@
-Je continue mon exploration du modding Minetest+VoxeLibre avec l'idée générale de faire un jeu, modpack ou serveur d'inspiration médiévale-fantastique, une sorte de **Dungeons & Crafts**. Les zombies (et les creepers !) n'ont, en effet, jamais été à mon goût dans Minecraft, raison pour laquelle j'ai adoré le [mod The Lord of the Rings](https://lotrminecraftmod.fandom.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki).
+Je continue mon exploration du modding Minetest+VoxeLibre avec l'idée générale de faire un jeu, modpack ou serveur d'inspiration médiévale-fantastique, une sorte de **Dungeons & Crafts**. Les zombies (et les [creepers](https://minecraft.fandom.com/fr/wiki/Creeper) !) n'ont, en effet, jamais été à mon goût dans Minecraft, raison pour laquelle j'ai adoré le [mod The Lord of the Rings](https://lotrminecraftmod.fandom.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki).
 
 J'ai parlé de modpack, car plutôt qu'un jeu à part entière, il est plus raisonnable d'envisager une succession de mini projets de mods, à réunir dans un modpack. Toujours l'approche Unix, en somme, diviser le problème en petites unités faisant très bien une tâche spécifique et construire sur le travail des autres.
 
@@ -22,9 +22,9 @@ Il n'est peut-être pas nécessaire de faire un jeu à part entière dérivé de
 J'ai commencé par écrire un mod permettant d'afficher la position du joueur en cas de mort.
 Ca existait déjà, mais c'est un problème qui me concernait en tant que joueur (surtout quand on meurt souvent et qu'on doit rapidement retourner sur les lieux pour récupérer son matériel avant qu'il ne disparaisse) et qui est suffisamment simple pour servir de premier projet.
 
-J'ai profité de l'occasion pour expérimenter certains mécanismes indispensables :
-* la modularité du code
-* la traduction des chaînes de caractères affichées dans plusieurs langues
+J'ai tout de même profité de l'occasion pour expérimenter certains mécanismes indispensables sur des projets plus importants :
+* la modularité du code,
+* la traduction des chaînes de caractères affichées dans plusieurs langues,
 * la [gestion des configurations](https://github.com/minetest/minetest/blob/master/builtin/settingtypes.txt) par l'interface utilisateur directement prévue dans Minetest !
 
 #### Assistance par IA générative
@@ -42,10 +42,25 @@ L'apprentissage de [Lua](https://fr.wikipedia.org/wiki/Lua) est assez rapide car
 Quelques liens intéressants : 
 * le livre [Programming in Lua](https://www.lua.org/pil/contents.html), le PIL, disponible gracieusement dans sa première édition, celles plus récentes étant commercialisées.
 * le [manuel de référence de la version 5.4](https://www.lua.org/manual/5.4/) (la dernière disponible), avec notamment la description de ce qui existe dans la [bibliothèque standard](https://www.lua.org/manual/5.4/manual.html#6).
-* un [site de tutoriels](https://www.tutorialspoint.com/lua/index.htm) plutôt clairs
+* un [site de tutoriels](https://www.tutorialspoint.com/lua/index.htm) plutôt clairs.
 
 #### Mods côté serveur ou côté client
-In fine, je n'ai pas encore publié ce premier mod sur GitHub, ni sur la [base de données de contenus Minetest](https://content.luanti.org/) car je l'ai fait et testé sur une partie hébergée en local, et que les choses sont différentes quand on joue sur des serveurs, ce qui est quand même beaucoup plus intéressant.
+In fine, je n'ai pas encore publié ce premier mod sur GitHub, ni sur la [base de données de contenus Minetest](https://content.luanti.org/), car je l'ai testé sur une partie mono-joueur hébergée en local et que les choses sont différentes quand on joue sur des serveurs, ce qui est quand même beaucoup plus intéressant !
 
+Au final, il vaut mieux que je refactorise mon code en deux mods séparés pour distinguer les fonctionnalités accessibles aux joueurs de celles contrôlées par les opérateurs de serveurs. notamment parce que : 
+* le processus d'installation des mods clients et serveurs diffère : 
+  * celui des mods serveurs (en mono-joueur ou pour les opérateurs de serveurs) est automatisé par l'interface homme-machine,
+  * l'[installation des mods clients](https://wiki.minetest.net/Installing_Client-Side_Mods) est manuelle et se fait dans un répertoire différent.
+* la plupart des serveurs n'ont et n'auront pas le mod que j'ai écrit, et qu'il faut que je fasse cette séparation de fonctionnalités si je veux en préserver quelques unes : 
+  * exemples de fonctionnalités contrôlables par le joueur : 
+    * affichage de la localisation de la dernière mort,
+    * gestion de l'historique des morts.
+  * exemples de fonctionnalités contrôlables par un opérateur de serveur : 
+    * capacité de se téléporter sur la localisation d'une mort,
+    * utilisation de coffres ("death chests") ou mécanismes similaires stockant l'inventaire du joueur au moment de son trépas.
+
+Le forum Minetest a une [section dédiée aux mods côté clients](https://forum.minetest.net/viewforum.php?f=53&sid=bd86016b88e682defcb0c7be810995eb), qui ne sont pas couverts dans le [livre du modding Minetest](https://rubenwardy.com/minetest_modding_book/en/index.html) et dont [l'API n'est pas encore stabilisée](https://wiki.minetest.net/Mods#Client-Side_Mods).
+
+Il y a enfin un exemple de mod côté client, le [mod preview](https://github.com/minetest/minetest/tree/master/clientmods/preview), dans le code source de Minetest. Pour l'instant c'est apparemment ce qui tient lieu de documentation de l'API...
 
 ## Les biomes et leur génération
