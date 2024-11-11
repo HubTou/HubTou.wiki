@@ -72,8 +72,6 @@ Le générateur dit "v7" (c'est un nom, pas un numéro de version => ça n'impli
 
 Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) ont l'air plus réalistes et il faut que je les essaie.
 
-Mais le principal hic est que les biomes sont répartis par affinité en fonction de critères de chaleur et d'humidité, plutôt qu'en fonction de la carte pré-établie de votre monde médiéval-fantastique préféré : [Terre du Milieu](http://lotrproject.com/map/#zoom=3&lat=-1701.5&lon=1500&layers=BTTTTTTTT), monde de [Greyhawk](https://www.aidedd.org/atlas/index.php?map=G), etc.
-
 #### La génération de cartes (mapgen) en lua
 Minetest, ici aussi, prévoit que l'on puisse proposer ses propres générateurs de cartes, dits *mapgens*.
 
@@ -83,4 +81,20 @@ La [base de données de contenus Minetest](https://content.luanti.org/) en donne
 * [Valleys Mapgen](https://content.luanti.org/packages/Gael%20de%20Sailly/valleys_mapgen/),
 * [Mapgen with Rivers](https://content.luanti.org/packages/Gael%20de%20Sailly/mapgen_rivers/).
 
+Mais le principal hic avec ces *mapgens* est que les biomes sont répartis par affinité en fonction de critères de chaleur et d'humidité, plutôt qu'en fonction de la carte pré-établie de votre monde médiéval-fantastique préféré : [Terre du Milieu](http://lotrproject.com/map/#zoom=3&lat=-1701.5&lon=1500&layers=BTTTTTTTT), monde de [Greyhawk](https://www.aidedd.org/atlas/index.php?map=G), etc.
+
 #### La génération de cartes d'après un plan
+D'où l'idée, comme le faisait le [mod The Lord of the Rings](https://lotrminecraftmod.fandom.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki) cité en début d'article, d'utiliser une carte pré-établie pour "guider" la génération de terrain, avec potentiellement un paramètre ou une carte supplémentaire pour gérer l'élévation du terrain, au-delà de la seule répartition des *biomes*.
+
+Ici encore, cela existe déjà, bien que de façon plus expérimentale : 
+* [realterrain v.0.1.0](https://github.com/bobombolo/realterrain)
+* [Geo Mapgen](https://github.com/gaelysam/geo-mapgen)
+* [world2minetest](https://github.com/fyrk/world2minetest)
+
+Et il serait intéressant de pouvoir générer des routes entre les principaux points d'intérêt de la carte.
+
+#### La fourniture de points d'intérêt clés-en-main
+🚧 TODO
+
+## Et les monstres dans tout ça ?
+🚧 TODO
