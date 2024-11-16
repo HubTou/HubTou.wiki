@@ -105,4 +105,29 @@ Following the [build instructions](https://github.com/minetest-mapserver/mapserv
 # rollup -c rollup.config.js
 # cd ..
 # go build
+# install -o root -g wheel -m 755 mapserver /usr/local/bin
+# mapserver -version
+```
+
+The last command produces the following output:
+```
+Mapserver version: dev
+OS: freebsd
+Architecture: amd64
+```
+
+## Installing the mapserver mod
+The [Mapserver mod](https://github.com/minetest-mapserver/mapserver/blob/master/doc/mod.md) is the complementary mod for the minetest-mapserver tool.
+
+It enables the mapserver to show current players with their positions and current time in your server, and (optionally) to be able to craft additional map objects such as:
+* POI: Point of interest
+* Label: A street or city label
+* Border: A border for cities or regions 
+
+```Shell
+# cd /usr/local/share/minetest/mods
+# fetch https://github.com/minetest-mapserver/mapserver_mod/archive/refs/tags/3.1.tar.gz
+# tar vxzf 3.1.tar.gz
+# rm 3.1.tar.gz
+# mv mapserver_mod-3.1 mapserver_mod
 ```
