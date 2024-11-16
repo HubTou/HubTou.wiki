@@ -126,6 +126,7 @@ It enables the mapserver to show current players with their positions and curren
 
 ```Shell
 # cd /usr/local/share/minetest/mods
+# # fetch the latest available version from https://github.com/minetest-mapserver/mapserver_mod/tags
 # fetch https://github.com/minetest-mapserver/mapserver_mod/archive/refs/tags/3.1.tar.gz
 # tar vxzf 3.1.tar.gz
 # rm 3.1.tar.gz
