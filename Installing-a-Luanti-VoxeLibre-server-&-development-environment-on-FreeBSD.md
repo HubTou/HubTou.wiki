@@ -93,7 +93,7 @@ The last command produces the following output:
 └── rollup@4.25.0
 ```
 
-### Building the minetest-mapserver Web server
+### Installing the minetest-mapserver Web server
 Following the [build instructions](https://github.com/minetest-mapserver/mapserver/blob/master/doc/building.md) gives:
 
 ```Shell
