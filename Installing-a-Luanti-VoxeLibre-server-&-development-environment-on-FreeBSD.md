@@ -165,10 +165,7 @@ Here's a list of those I noticed:
   * [Chat Translator](https://content.luanti.org/packages/Droog71/chat_translator/) - Translates chat messages in Minetest using LibreTranslate
   * [Inventory Pouches](https://content.luanti.org/packages/Impulse/inventory_pouches/) - Adds inventory pouches
   * [VoxeLibre /sit and /lay](https://content.luanti.org/packages/rudzik8/mcl_cozy/) - Sit and lay using chat commands in VoxeLibre (ex. MineClone2) or Mineclonia
-* 🚧 ...
-
-## Other mods, unfortunately incompatible with VoxeLibre 😢
-* 🚧 ...
+* ...
 
 # Installing a Lua/Luanti development environment on FreeBSD
 As I intend to do some mod development for Luanti/VoxeLibre, here are some Lua tools that can be helpful.
