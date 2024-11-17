@@ -305,7 +305,7 @@ chmod 755 startms stopms
 chown luanti:luanti startms stopms
 ```
 
-### Servers launch!
+## Servers launch!
 We're now ready to launch the servers:
 ```Shell
 cd ~luanti
@@ -313,7 +313,9 @@ cd ~luanti
 ./startvl
 ```
 
-Then point your favourite Web browser to the mapserver URL, and you Luanti client to your server's IP:port address and enjoy!
+Then point your favourite Web browser to the mapserver URL, and your Luanti client to your server's IP:port address.
+
+You'll now be able to prepare the server to welcome its first players, before announcing the server availability to the world!
 
 ## Other mods that VoxeLibre server owners have been installing
 Here are a few of those I've seen, with a personal appreciation of their usefulness:
