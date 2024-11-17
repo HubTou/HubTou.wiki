@@ -98,3 +98,6 @@ Et il serait intéressant de pouvoir générer des routes entre les principaux p
 
 ## Et les monstres dans tout ça ?
 🚧 TODO
+
+---
+[Commentaires sur cet article](https://github.com/HubTou/HubTou/discussions/5)
