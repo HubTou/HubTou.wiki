@@ -133,16 +133,41 @@ mv mapserver_mod-3.1 mapserver_mod
 
 ## Other mods that VoxeLibre server owners have been installing
 Here are a few of those I've seen, with a personal appreciation of their usefulness:
-* [j_mute](https://content.luanti.org/packages/j45/j_mute/) - Mute players that are spamming ❤️
-* [notices](https://content.luanti.org/packages/Lone_Wolf/notices/) - Adds chatcommands server staff can use for announcements ❤️❤️
-* [Playtimes](https://content.luanti.org/packages/Neuromancer/playtimes/) - /playtimes command lets users see the playtimes & last login time for all users on the server ❤️
-* [Protector Redo (protector)](https://content.luanti.org/packages/TenPlus1/protector/) - Lets players craft special blocks to protect their builds or disable PVP in areas ❤️❤️
-* [Sethome](https://content.luanti.org/packages/Minetest/sethome/) - Set a home position you can teleport back to anytime
-* [eXtended Ban 2 (xban2)](https://content.luanti.org/packages/kaeza/xban2/) - Tempbanning and better banning by keeping track of usernames and IP addresses ❤️❤️
+* Server administration:
+  * [j_mute](https://content.luanti.org/packages/j45/j_mute/) - Mute players that are spamming ❤️
+  * [notices](https://content.luanti.org/packages/Lone_Wolf/notices/) - Adds chatcommands server staff can use for announcements ❤️❤️
+  * [eXtended Ban 2 (xban2)](https://content.luanti.org/packages/kaeza/xban2/) - Tempbanning and better banning by keeping track of usernames and IP addresses ❤️❤️
+* Gameplay:
+  * [Protector Redo (protector)](https://content.luanti.org/packages/TenPlus1/protector/) - Lets players craft special blocks to protect their builds or disable PVP in areas ❤️❤️
+* Comfort:
+  * [Playtimes](https://content.luanti.org/packages/Neuromancer/playtimes/) - /playtimes command lets users see the playtimes & last login time for all users on the server ❤️
+  * [Sethome](https://content.luanti.org/packages/Minetest/sethome/) - Set a home position you can teleport back to anytime
 
 ## Other mods that I want to try on my servers
 Here's a list of those I noticed:
-* [Trading](https://content.luanti.org/packages/ROllerozxa/trading/) - Trade items with other players
+* Server administration:
+  * [Chat Log](https://content.luanti.org/packages/AntumDeluge/chatlog/) - Save chat history
+  * [Inventory Admin](https://content.luanti.org/packages/Impulse/inventory_admin/) - Enables admins to manage the inventory of players
+  * [Serverguide](https://content.luanti.org/packages/AiTechEye/serverguide/) - The serverguide
+* Gameplay:
+  * Economy (choose one of):
+    * [BitChange](https://content.luanti.org/packages/Krock/bitchange/) - Money items for your world
+    * [Currency](https://content.luanti.org/packages/mt-mods/currency/) - Provides shops, barter tables, safes, and multiple denominations of currency, called "Minegeld" ❓
+  * Player factions (choose one of):
+    * [Equipes](https://content.luanti.org/packages/Zughy/parties/) - Rejoin your friends and create a team!
+    * [Playerfactions](https://content.luanti.org/packages/mt-mods/playerfactions/) - A simple mod which allows player created factions
+  * Misc.:
+    * [PVP Toggle](https://content.luanti.org/packages/Impulse/pvp_toggle/) - Enables you to choose whether you want to PVP or not
+    * [Server Shops](https://content.luanti.org/packages/AntumDeluge/server_shop/) - Shops intended to be set up by server administrators
+    * [Trading](https://content.luanti.org/packages/ROllerozxa/trading/) - Trade items with other players
+* Comfort:
+  * [Bed Notifications](https://content.luanti.org/packages/Bob64/bed_notify/) - This adds chat messages that tell other players when a player leaves or enters a bed and when players can sleep
+  * [Chat Translator](https://content.luanti.org/packages/Droog71/chat_translator/) - Translates chat messages in Minetest using LibreTranslate
+  * [Inventory Pouches](https://content.luanti.org/packages/Impulse/inventory_pouches/) - Adds inventory pouches
+  * [VoxeLibre /sit and /lay](https://content.luanti.org/packages/rudzik8/mcl_cozy/) - Sit and lay using chat commands in VoxeLibre (ex. MineClone2) or Mineclonia
+* 🚧 ...
+
+## Other mods, unfortunately incompatible with VoxeLibre 😢
 * 🚧 ...
 
 # Installing a Lua/Luanti development environment on FreeBSD
