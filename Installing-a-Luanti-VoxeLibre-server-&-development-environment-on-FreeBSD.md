@@ -94,14 +94,19 @@ The last command produces the following output:
 ```
 
 ### Installing the minetest-mapserver Web server
-Following the [build instructions](https://github.com/minetest-mapserver/mapserver/blob/master/doc/building.md) gives:
+Following the [build instructions](https://github.com/minetest-mapserver/mapserver/blob/master/doc/building.md), execute these commands:
+
+The lines with "for VoxeLibre compatibility" comments are optional. Moreover they do not seem to change the binary produced...
 
 ```Shell
 # cd /tmp
 # # select the latest available version from https://github.com/minetest-mapserver/mapserver/releases
 # fetch https://github.com/minetest-mapserver/mapserver/archive/refs/tags/v4.9.1.tar.gz
 # tar vxzf v4.9.1.tar.gz
-# cd mapserver-4.9.1/public
+# cd mapserver-4.9.1
+# mv colors.txt colors.txt.OLD # for VoxeLibre compatibility
+# cp /usr/local/share/minetest/games/voxelibre/tools/colors.txt . # for VoxeLibre compatibility
+# cd public
 # rollup -c rollup.config.js
 # cd ..
 # go build
@@ -132,3 +137,6 @@ It enables the mapserver to show current players with their positions and curren
 # rm 3.1.tar.gz
 # mv mapserver_mod-3.1 mapserver_mod
 ```
+
+---
+[Comments for this post](https://github.com/HubTou/HubTou/discussions/1)
