@@ -141,13 +141,13 @@ mv mapserver_mod-3.1 mapserver_mod
 🚧 TODO
 
 ## Other mods that VoxeLibre server owners have been installing
-Here are a few of those I've seen:
-* [j_mute](https://content.luanti.org/packages/j45/j_mute/) - Mute players that are spamming
-* [notices](https://content.luanti.org/packages/Lone_Wolf/notices/) - Adds chatcommands server staff can use for announcements
-* [Playtimes](https://content.luanti.org/packages/Neuromancer/playtimes/) - /playtimes command lets users see the playtimes & last login time for all users on the server
-* [Protector Redo (protector)](https://content.luanti.org/packages/TenPlus1/protector/) - Lets players craft special blocks to protect their builds or disable PVP in areas
+Here are a few of those I've seen, with a personal appreciation of their usefulness:
+* [j_mute](https://content.luanti.org/packages/j45/j_mute/) - Mute players that are spamming ❤️
+* [notices](https://content.luanti.org/packages/Lone_Wolf/notices/) - Adds chatcommands server staff can use for announcements ❤️❤️
+* [Playtimes](https://content.luanti.org/packages/Neuromancer/playtimes/) - /playtimes command lets users see the playtimes & last login time for all users on the server ❤️
+* [Protector Redo (protector)](https://content.luanti.org/packages/TenPlus1/protector/) - Lets players craft special blocks to protect their builds or disable PVP in areas ❤️❤️
 * [Sethome](https://content.luanti.org/packages/Minetest/sethome/) - Set a home position you can teleport back to anytime
-* [eXtended Ban 2 (xban2)](https://content.luanti.org/packages/kaeza/xban2/) - Tempbanning and better banning by keeping track of usernames and IP addresses
+* [eXtended Ban 2 (xban2)](https://content.luanti.org/packages/kaeza/xban2/) - Tempbanning and better banning by keeping track of usernames and IP addresses ❤️❤️
 
 # Installing a Lua/Luanti development environment on FreeBSD
 As I intend to do some mod development for Luanti/VoxeLibre, here are some Lua tools that can be helpful.
