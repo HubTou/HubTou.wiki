@@ -5,7 +5,8 @@ A big part of them will probably be written in French. Use your favourite AI or 
 
 Use the [Discussions](https://github.com/HubTou/HubTou/discussions) link above to if you want to add your wisdom and insights to those contents.
 
-* 2024-11-11 - [Mod(ifi)er Minetest, vers un Dungeons & Crafts ?](https://github.com/HubTou/HubTou/wiki/Mod(ifi)er-Minetest,-vers-un-Dungeons-&-Crafts-%3F)
-* 2024-10-20 - [Minetest et VoxeLibre : un super clone de Minecraft et plus encore !](https://github.com/HubTou/HubTou/wiki/Minetest-et-VoxeLibre-:-un-super-clone-de-Minecraft-et-plus-encore-!)
-* 2024-08-31 - [Politiques publiques sur les systèmes d'information et le numérique](https://github.com/HubTou/HubTou/wiki/Politiques-publiques-sur-les-syst%C3%A8mes-d'information-et-le-num%C3%A9rique)
-* 2024-08-29 - [Intégration de graphiques dans une page Markdown avec Mermaid](https://github.com/HubTou/HubTou/wiki/Int%C3%A9gration-de-graphiques-dans-une-page-Markdown-avec-Mermaid)
+* 2024-11-17 🇬🇧 [Installing a Luanti/VoxeLibre server & development environment on FreeBSD](https://github.com/HubTou/HubTou/wiki/Installing-a-Luanti-VoxeLibre-server-&-development-environment-on-FreeBSD)
+* 2024-11-11 🇫🇷 [Mod(ifi)er Minetest, vers un Dungeons & Crafts ?](https://github.com/HubTou/HubTou/wiki/Mod(ifi)er-Minetest,-vers-un-Dungeons-&-Crafts-%3F)
+* 2024-10-20 🇫🇷 [Minetest et VoxeLibre : un super clone de Minecraft et plus encore !](https://github.com/HubTou/HubTou/wiki/Minetest-et-VoxeLibre-:-un-super-clone-de-Minecraft-et-plus-encore-!)
+* 2024-08-31 🇫🇷 [Politiques publiques sur les systèmes d'information et le numérique](https://github.com/HubTou/HubTou/wiki/Politiques-publiques-sur-les-syst%C3%A8mes-d'information-et-le-num%C3%A9rique)
+* 2024-08-29 🇫🇷 [Intégration de graphiques dans une page Markdown avec Mermaid](https://github.com/HubTou/HubTou/wiki/Int%C3%A9gration-de-graphiques-dans-une-page-Markdown-avec-Mermaid)
