@@ -2,10 +2,11 @@
 
 ## Installing Luanti
 [Luanti](https://www.luanti.org/) is available from the FreeBSD ports collection under its former *minetest* name.
+
+Unless noted otherwise, all the instructions provided are to be executed with *root* privileges.
 ```Shell
-# cd /usr/ports/games/minetest
-# make install clean
-# minetest --version
+pkg install minetest
+minetest --version
 ```
 
 The last command produces the following output:
@@ -30,14 +31,14 @@ If you have a window manager on your FreeBSD system, just launch *minetest* and 
 
 Otherwise, execute the following commands:
 ```Shell
-# cd /usr/local/share/minetest/
-# mkdir games
-# cd games
-# # fetch the latest available version from https://git.minetest.land/VoxeLibre/VoxeLibre/tags
-# fetch https://git.minetest.land/VoxeLibre/VoxeLibre/archive/0.87.2.tar.gz
-# tar vxzf 0.87.2.tar.gz
-# rm 0.87.2.tar.gz
-# minetest --gameid list
+cd /usr/local/share/minetest/
+mkdir games
+cd games
+# fetch the latest available version from https://git.minetest.land/VoxeLibre/VoxeLibre/tags
+fetch https://git.minetest.land/VoxeLibre/VoxeLibre/archive/0.87.2.tar.gz
+tar vxzf 0.87.2.tar.gz
+rm 0.87.2.tar.gz
+minetest --gameid list
 ```
 
 The last command produces the following output:
@@ -51,12 +52,12 @@ voxelibre
 It goes beyond Minecraft compatibility and thus is optional.
 
 ```Shell
-# cd /usr/local/share/minetest/
-# mkdir mods
-# cd mods
-# fetch https://git.minetest.land/VoxeLibre/VoxeLibre-Plus/archive/master.tar.gz
-# tar vxzf master.tar.gz
-# rm master.tar.gz
+cd /usr/local/share/minetest/
+mkdir mods
+cd mods
+fetch https://git.minetest.land/VoxeLibre/VoxeLibre-Plus/archive/master.tar.gz
+tar vxzf master.tar.gz
+rm master.tar.gz
 ```
 
 ## Installing the minetest-mapserver Web server
@@ -67,9 +68,8 @@ In order to install it, you'll need a Go compiler and [rollup.js](https://rollup
 ### Installing the Go compiler
 The Go language compiler is (of course!) in the FreeBSD ports collection.
 ```Shell
-# cd /usr/ports/lang/go
-# make install clean
-# go version
+pkg install go
+go version
 ```
 
 The last command produces the following output:
@@ -79,10 +79,9 @@ go version go1.21.13 freebsd/amd64
 
 ### Installing the rollup tool
 ```Shell
-# cd /usr/ports/www/npm
-# make install clean
-# npm install --global rollup
-# npm ls -g
+pkg install npm
+npm install --global rollup
+npm ls -g
 ```
 
 The last command produces the following output:
@@ -99,19 +98,19 @@ Following the [build instructions](https://github.com/minetest-mapserver/mapserv
 The lines with "for VoxeLibre compatibility" comments are optional. Moreover they do not seem to change the binary produced...
 
 ```Shell
-# cd /tmp
-# # select the latest available version from https://github.com/minetest-mapserver/mapserver/releases
-# fetch https://github.com/minetest-mapserver/mapserver/archive/refs/tags/v4.9.1.tar.gz
-# tar vxzf v4.9.1.tar.gz
-# cd mapserver-4.9.1
-# mv colors.txt colors.txt.OLD # for VoxeLibre compatibility
-# cp /usr/local/share/minetest/games/voxelibre/tools/colors.txt . # for VoxeLibre compatibility
-# cd public
-# rollup -c rollup.config.js
-# cd ..
-# go build
-# install -o root -g wheel -m 755 mapserver /usr/local/bin
-# mapserver -version
+cd /tmp
+# select the latest available version from https://github.com/minetest-mapserver/mapserver/releases
+fetch https://github.com/minetest-mapserver/mapserver/archive/refs/tags/v4.9.1.tar.gz
+tar vxzf v4.9.1.tar.gz
+cd mapserver-4.9.1
+mv colors.txt colors.txt.OLD # for VoxeLibre compatibility
+cp /usr/local/share/minetest/games/voxelibre/tools/colors.txt . # for VoxeLibre compatibility
+cd public
+rollup -c rollup.config.js
+cd ..
+go build
+install -o root -g wheel -m 755 mapserver /usr/local/bin
+mapserver -version
 ```
 
 The last command produces the following output:
@@ -130,16 +129,40 @@ It enables the mapserver to show current players with their positions and curren
 * Border: A border for cities or regions 
 
 ```Shell
-# cd /usr/local/share/minetest/mods
-# # fetch the latest available version from https://github.com/minetest-mapserver/mapserver_mod/tags
-# fetch https://github.com/minetest-mapserver/mapserver_mod/archive/refs/tags/3.1.tar.gz
-# tar vxzf 3.1.tar.gz
-# rm 3.1.tar.gz
-# mv mapserver_mod-3.1 mapserver_mod
+cd /usr/local/share/minetest/mods
+# fetch the latest available version from https://github.com/minetest-mapserver/mapserver_mod/tags
+fetch https://github.com/minetest-mapserver/mapserver_mod/archive/refs/tags/3.1.tar.gz
+tar vxzf 3.1.tar.gz
+rm 3.1.tar.gz
+mv mapserver_mod-3.1 mapserver_mod
 ```
 
-# Installing a Lua/Luanti development environment on FreeBSD
+## Creating a Luanti/VoxeLibre server
 🚧 TODO
+
+# Installing a Lua/Luanti development environment on FreeBSD
+As I intend to do some mod development for Luanti/VoxeLibre, here are some Lua tools that can be helpful.
+
+## Installing Lua, its packages manager and a linter
+They all are in the FreeBSD ports collection, as well as [many other Lua packages](https://www.freshports.org/search.php?stype=name&method=match&query=lua&num=100&category=&orderby=category&orderbyupdown=asc&search=Search&format=html&branch=head):
+```Shell
+pkg install lua54
+pkg install lua54-luarocks # the packages manager
+pkg install lua54-luacheck # a Lua linter
+luarocks54 list
+```
+
+The last command produces the following output:
+```
+Rocks installed for Lua 5.4
+---------------------------
+
+lpeg
+   1.1.0-2 (installed) - /usr/local/lib/luarocks/rocks-5.4
+
+luajson
+   1.3.4-1 (installed) - /usr/local/lib/luarocks/rocks-5.4
+```
 
 ---
 [Comments for this post](https://github.com/HubTou/HubTou/discussions/1)
