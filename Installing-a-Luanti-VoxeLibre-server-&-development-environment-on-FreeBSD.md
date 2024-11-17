@@ -196,7 +196,7 @@ Be peculiarly sure to set the following parameters in the Server section:
 # static_spawnpoint =
 ```
 
-Eventually review settings in the *Networking*, *Server Security* *Client-side Modding*, *Server Gameplay*, *Mapgen* sections (and everything else if you are motivated).
+Eventually review settings in the *Networking*, *Server Security*, *Client-side Modding*, *Server Gameplay* and *Mapgen* sections (and everything else if you are motivated).
 
 And set this:
 ```
@@ -232,7 +232,7 @@ chown luanti:luanti startvl stopvl
 ```
 
 Then:
-* ⚠️ **switch to your luanti account**,
+* ⚠️ **switch to your newly created luanti account**,
 * execute the *startvl* script,
 * wait a minute,
 * execute the *stopvl* script.
