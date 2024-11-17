@@ -134,8 +134,8 @@ mv mapserver_mod-3.1 mapserver_mod
 First, we create a new, unprivileged, system account to run the server (or one of them) and own its files:
 ```Shell
 adduser -w random -M 0750 -f - << EOF
-> luanti::::::Luanti server owner::/bin/sh:
-> EOF
+luanti::::::Luanti server owner::/bin/sh:
+EOF
 ```
 
 ### Configure the server
@@ -203,7 +203,39 @@ And set this:
 disallow_empty_password = true
 ```
 
-### Server launch
+### Initial server launch
+Create a start and a stop script for the server:
+```Shell
+cat > start << EOF
+#!/bin/sh
+export HOME=/home/luanti
+cd $HOME
+nohup minetestserver --gameid voxelibre --config voxelibre.conf > voxelibre.log 2>&1 &
+echo $! > voxelibre.pid
+EOF
+cat > stop << EOF
+#!/bin/sh
+export HOME=/home/luanti
+cd ${HOME}
+if [ -f voxelibre.pid ]
+then
+        PID=`cat voxelibre.pid`
+        kill -TERM ${PID}
+        rm voxelibre.pid
+else
+        echo "Luanti/VoxeLibre server doesn't seem to be running?"
+fi
+EOF
+chmod 755 start stop
+chown luanti:luanti start stop
+```
+
+Then:
+* **switch to your luanti account**,
+* execute the *start* script,
+* wait a minute,
+* execute the "*stop script*.
+
 
 🚧 TODO
 
