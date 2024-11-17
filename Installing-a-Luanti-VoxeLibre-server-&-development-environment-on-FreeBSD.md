@@ -129,6 +129,12 @@ mv mapserver_mod-3.1 mapserver_mod
 ```
 
 ## Creating a Luanti/VoxeLibre server
+```Shell
+adduser -w random -M 0750 -f - << EOF
+> luanti::::::Luanti server owner::/bin/sh:
+> EOF
+```
+
 🚧 TODO
 
 ## Other mods that VoxeLibre server owners have been installing
