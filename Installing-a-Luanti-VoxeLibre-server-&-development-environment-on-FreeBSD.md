@@ -257,6 +257,42 @@ load_mod_mapserver = false
 ```
 
 ## Creating the companion minetest-mapserver
+From the previous "*.minetest/worlds/world*" directory, execute the following instructions:
+```Shell
+ln -s /usr/local/share/minetest/games/voxelibre/tools/colors.txt .
+mapserver -createconfig
+```
+
+If you want the Web server to bind to a different TCP port than 8080 (which is usually scanned by a lot of people), change the port number to what suits you in the *mapserver.json* file.
+
+Then let's create *startms* and *stopms* scripts in the HOME directory:
+```Shell
+cd
+cat > startms << EOF
+#!/bin/sh
+export HOME=/home/luanti/.minetest/worlds/world
+export LOGFILE=/home/luanti/mapserver.log
+cd $HOME
+nohup mapserver > ${LOGFILE} 2>&1 &
+echo $! > mapserver.pid
+EOF
+cat > stopms << EOF
+#!/bin/sh
+export HOME=/home/luanti/.minetest/worlds/world
+cd ${HOME}
+if [ -f mapserver.pid ]
+then
+        PID=`cat mapserver.pid`
+        kill -TERM ${PID}
+        rm mapserver.pid
+else
+        echo "Minetest-Mapserver doesn't seem to be running?"
+fi
+EOF
+chmod 755 startms stopms
+chown luanti:luanti startms stopms
+```
+
 
 🚧 TODO
 
