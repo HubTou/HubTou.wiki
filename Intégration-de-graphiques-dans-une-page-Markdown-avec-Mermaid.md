@@ -30,3 +30,6 @@ Je cherche encore comment faire les choses suivantes :
 Aucune des "solutions" suggérées par IA génératives ne fonctionne à date, du moins dans l'environnement GitHub qui m'intéresse.
 
 Il faut que je fasse plus d'essais à l'occasion...
+
+---
+[Commentaires sur cet article](https://github.com/HubTou/HubTou/discussions/2)
