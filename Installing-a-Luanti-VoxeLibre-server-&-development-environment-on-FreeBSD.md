@@ -209,8 +209,9 @@ Create a start and a stop script for the server:
 cat > start << EOF
 #!/bin/sh
 export HOME=/home/luanti
+export LOGFILE=/dev/null
 cd $HOME
-nohup minetestserver --gameid voxelibre --config voxelibre.conf > voxelibre.log 2>&1 &
+nohup minetestserver --gameid voxelibre --config voxelibre.conf > ${LOGFILE} 2>&1 &
 echo $! > voxelibre.pid
 EOF
 cat > stop << EOF
@@ -231,11 +232,29 @@ chown luanti:luanti start stop
 ```
 
 Then:
-* **switch to your luanti account**,
+* ⚠️ **switch to your luanti account**,
 * execute the *start* script,
 * wait a minute,
-* execute the "*stop script*.
+* execute the *stop* script.
 
+The server log is located in "*.minetest/debug.txt*".
+
+Check if you find error messages inside. If yes, fix them. If no, continue...
+
+Get into your "*.minetest/worlds/world*" directory, and edit your *world.mt* file to change the *load_mod_* directives to true.
+
+If you only installed the 2 mods we discussed so far, there you'll find:
+```
+load_mod_mcl_more_recipes = false
+load_mod_mcl_more_blocks = false
+load_mod_mcl_modpack_ver = false
+load_mod_mcl_end_portal_bucket = false
+load_mod_mcl_extra_structures = false
+load_mod_mcl_amethyst_extras = false
+load_mod_mcl_crimson_extras = false
+load_mod_mcl_copper_stuff = false
+load_mod_mapserver = false
+```
 
 🚧 TODO
 
