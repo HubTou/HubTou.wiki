@@ -23,3 +23,6 @@ Mise à jour :
 Quelques uns de mes posts LinkedIn autour du sujet :
 * [L'enseignement de l'informatique au lycée, en France, est un échec](https://www.linkedin.com/feed/update/urn:li:activity:7117745225413840896/)
 * [La place du numérique dans le gouvernement Barnier](https://www.linkedin.com/feed/update/urn:li:ugcPost:7243558278830469120/?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7243558278830469120%2C7243676256989249537%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287243676256989249537%2Curn%3Ali%3AugcPost%3A7243558278830469120%29)
+
+---
+[Commentaires sur cet article](https://github.com/HubTou/HubTou/discussions/3)
