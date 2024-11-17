@@ -102,18 +102,14 @@ cd /tmp
 # select the latest available version from https://github.com/minetest-mapserver/mapserver/releases
 fetch https://github.com/minetest-mapserver/mapserver/archive/refs/tags/v4.9.1.tar.gz
 tar vxzf v4.9.1.tar.gz
-cd mapserver-4.9.1
-mv colors.txt colors.txt.OLD # for VoxeLibre compatibility
-cp /usr/local/share/minetest/games/voxelibre/tools/colors.txt . # for VoxeLibre compatibility
-cd public
+cd mapserver-4.9.1/public
 rollup -c rollup.config.js
 cd ..
 go build
 install -o root -g wheel -m 755 mapserver /usr/local/bin
 mapserver -version
 ```
-
-The lines with "for VoxeLibre compatibility" comments are optional. Moreover they do not seem to change the binary produced...
+Note that in order for VoxeLibre blocks to be correctly supported, you'll need to copy or link its colors.txt file (/usr/local/share/minetest/games/voxelibre/tools/colors.txt) in the same directory where the mapserver runs, that is to say your world folder (the one with the *world.mt* and *map.sqlite* files).
 
 ## Installing the mapserver mod
 The [Mapserver mod](https://github.com/minetest-mapserver/mapserver/blob/master/doc/mod.md) is the complementary mod for the minetest-mapserver tool.
