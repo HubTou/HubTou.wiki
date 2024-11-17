@@ -204,9 +204,9 @@ disallow_empty_password = true
 ```
 
 ### Initial server launch
-Create a start and a stop script for the server:
+Create start and a stop scripts for the server:
 ```Shell
-cat > start << EOF
+cat > startvl << EOF
 #!/bin/sh
 export HOME=/home/luanti
 export LOGFILE=/dev/null
@@ -214,7 +214,7 @@ cd $HOME
 nohup minetestserver --gameid voxelibre --config voxelibre.conf > ${LOGFILE} 2>&1 &
 echo $! > voxelibre.pid
 EOF
-cat > stop << EOF
+cat > stopvl << EOF
 #!/bin/sh
 export HOME=/home/luanti
 cd ${HOME}
@@ -227,15 +227,15 @@ else
         echo "Luanti/VoxeLibre server doesn't seem to be running?"
 fi
 EOF
-chmod 755 start stop
-chown luanti:luanti start stop
+chmod 755 startvl stopvl
+chown luanti:luanti startvl stopvl
 ```
 
 Then:
 * ⚠️ **switch to your luanti account**,
-* execute the *start* script,
+* execute the *startvl* script,
 * wait a minute,
-* execute the *stop* script.
+* execute the *stopvl* script.
 
 The server log is located in "*.minetest/debug.txt*".
 
@@ -293,6 +293,7 @@ chmod 755 startms stopms
 chown luanti:luanti startms stopms
 ```
 
+### Servers launch!
 
 🚧 TODO
 
