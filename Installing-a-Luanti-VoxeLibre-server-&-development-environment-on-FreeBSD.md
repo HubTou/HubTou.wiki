@@ -24,6 +24,8 @@ STATIC_SHAREDIR="/usr/local/share/minetest"
 STATIC_LOCALEDIR="/usr/local/share/locale"
 ```
 
+Version 5.10.0 is not yet available in the ports collection.
+
 ## Installing the VoxeLibre game
 [VoxeLibre](https://content.luanti.org/packages/Wuzzy/mineclone2/), the best Minecraft clone available, is not in the port collection.
 
@@ -95,8 +97,6 @@ The last command produces the following output:
 ### Installing the minetest-mapserver Web server
 Following the [build instructions](https://github.com/minetest-mapserver/mapserver/blob/master/doc/building.md), execute these commands:
 
-The lines with "for VoxeLibre compatibility" comments are optional. Moreover they do not seem to change the binary produced...
-
 ```Shell
 cd /tmp
 # select the latest available version from https://github.com/minetest-mapserver/mapserver/releases
@@ -113,12 +113,7 @@ install -o root -g wheel -m 755 mapserver /usr/local/bin
 mapserver -version
 ```
 
-The last command produces the following output:
-```
-Mapserver version: dev
-OS: freebsd
-Architecture: amd64
-```
+The lines with "for VoxeLibre compatibility" comments are optional. Moreover they do not seem to change the binary produced...
 
 ## Installing the mapserver mod
 The [Mapserver mod](https://github.com/minetest-mapserver/mapserver/blob/master/doc/mod.md) is the complementary mod for the minetest-mapserver tool.
