@@ -261,6 +261,7 @@ From the previous "*.minetest/worlds/world*" directory, execute the following in
 ```Shell
 ln -s /usr/local/share/minetest/games/voxelibre/tools/colors.txt .
 mapserver -createconfig
+echo "mapserver.enable_crafting = true" >> /home/luanti/voxelibre.conf
 ```
 
 If you want the Web server to bind to a different TCP port than 8080 (which is usually scanned by a lot of people), change the port number to what suits you in the *mapserver.json* file.
