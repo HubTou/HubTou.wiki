@@ -309,8 +309,8 @@ chown luanti:luanti startms stopms
 We're now ready to launch the servers:
 ```Shell
 cd ~luanti
-startms
-startvl
+./startms
+./startvl
 ```
 
 Then point your favourite Web browser to the mapserver URL, and you Luanti client to your server's IP:port address and enjoy!
