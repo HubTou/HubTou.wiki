@@ -256,6 +256,8 @@ load_mod_mcl_copper_stuff = false
 load_mod_mapserver = false
 ```
 
+## Creating the companion minetest-mapserver
+
 🚧 TODO
 
 ## Other mods that VoxeLibre server owners have been installing
