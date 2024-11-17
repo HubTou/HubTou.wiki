@@ -25,6 +25,8 @@ Je cherche encore comment faire les choses suivantes :
 * Mettre des liens dans les branches et feuilles
 * Réussir à afficher des icones dans les branches et feuilles (on voit que ça ne fonctionne pas dans l'exemple ci-dessus, ce qui est dommage car il y en a un [catalogue](https://fontawesome.com/v5/search?o=r&m=free) plutôt sympathique)
 
+[PlantUML](https://github.com/plantuml/plantuml) est un autre outil qui permet de [faire des cartes cognitives à partir de descriptions textuelles](https://plantuml.com/fr/mindmap-diagram), avec peut-être plus de flexibilité que Mermaid...
+
 ## Test rendu nuage de tags
 
 Aucune des "solutions" suggérées par IA génératives ne fonctionne à date, du moins dans l'environnement GitHub qui m'intéresse.
