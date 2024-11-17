@@ -144,7 +144,7 @@ Here are a few of those I've seen, with a personal appreciation of their usefuln
 * [Sethome](https://content.luanti.org/packages/Minetest/sethome/) - Set a home position you can teleport back to anytime
 * [eXtended Ban 2 (xban2)](https://content.luanti.org/packages/kaeza/xban2/) - Tempbanning and better banning by keeping track of usernames and IP addresses ❤️❤️
 
-## Other mods that I want to try
+## Other mods that I want to try on my servers
 Here's a list of those I noticed:
 * [Trading](https://content.luanti.org/packages/ROllerozxa/trading/) - Trade items with other players
 * 🚧 ...
