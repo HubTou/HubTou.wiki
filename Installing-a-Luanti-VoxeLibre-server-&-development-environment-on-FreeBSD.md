@@ -129,11 +129,81 @@ mv mapserver_mod-3.1 mapserver_mod
 ```
 
 ## Creating a Luanti/VoxeLibre server
+
+### Create a system account and directory
+First, we create a new, unprivileged, system account to run the server (or one of them) and own its files:
 ```Shell
 adduser -w random -M 0750 -f - << EOF
 > luanti::::::Luanti server owner::/bin/sh:
 > EOF
 ```
+
+### Configure the server
+Then we initialize the server configuration:
+```Shell
+cd ~luanti
+cp /usr/local/etc/minetest.conf voxelibre.conf
+cat /usr/local/share/minetest/games/voxelibre/minetest.conf >> voxelibre.conf
+chown luanti ~luanti/minetest.conf
+```
+
+And we edit it to our liking.
+
+Be peculiarly sure to set the following parameters in the Server section:
+```
+#    Name of the player.
+#    When running a server, clients connecting with this name are admins.
+#    When starting from the main menu, this is overridden.
+#    type: string
+# name =
+
+### Serverlist and MOTD
+
+#    Name of the server, to be displayed when players join and in the serverlist.
+#    type: string
+# server_name = Minetest server
+
+#    Description of server, to be displayed when players join and in the serverlist.
+#    type: string
+# server_description = mine here
+
+#    Domain name of server, to be displayed in the serverlist.
+#    type: string
+# server_address = game.minetest.net
+
+#    Homepage of server, to be displayed in the serverlist.
+#    type: string
+# server_url = https://minetest.net
+
+#    Automatically report to the serverlist.
+#    type: bool
+# server_announce = false
+
+#    Announce to this serverlist.
+#    type: string
+# serverlist_url = servers.minetest.net
+
+#    Message of the day displayed to players connecting.
+#    type: string
+# motd =
+
+#    Maximum number of players that can be connected simultaneously.
+#    type: int min: 0 max: 65535
+# max_users = 15
+
+#    If this is set, players will always (re)spawn at the given position.
+#    type: string
+# static_spawnpoint =
+```
+
+Eventually review settings in the *Networking*, *Server Security* *Client-side Modding*, *Server Gameplay*, *Mapgen* sections (and everything else if you are motivated).
+
+And set this:
+```
+disallow_empty_password = true
+```
+
+### Server launch
 
 🚧 TODO
 
