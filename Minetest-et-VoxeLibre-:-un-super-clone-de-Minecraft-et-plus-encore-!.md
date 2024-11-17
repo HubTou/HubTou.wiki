@@ -19,3 +19,6 @@ La documentation pour écrire des mods semble excellente, et cela m'a donné env
 Il y a [plein de mods disponibles](https://content.minetest.net/packages/?type=mod), et notamment des mods ressemblant (de loin seulement !) au mod Minecraft [The Lord of the Rings](https://lotrminecraftmod.fandom.com/wiki/The_Lord_of_the_Rings_Minecraft_Mod_Wiki) auquel j'ai beaucoup joué, tels que [Lord of the Test](https://github.com/minetest-LOTR/Lord-of-the-Test) et [Lord of the Test: Third Age](https://github.com/minetest-LOTR/Third-Age). Je compte prochainement les essayer...
 
 En attendant, je ne peux que vous encourager à tester ou retester Minetest/VoxeLibre. Si vous aimez ou avez aimé Minecraft, vous ne devriez pas être déçu.
+
+---
+[Commentaires sur cet article](https://github.com/HubTou/HubTou/discussions/4)
