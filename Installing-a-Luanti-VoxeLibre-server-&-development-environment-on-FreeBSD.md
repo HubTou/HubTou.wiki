@@ -262,7 +262,7 @@ From the previous "*.minetest/worlds/world*" directory, execute the following in
 ln -s /usr/local/share/minetest/games/voxelibre/tools/colors.txt .
 mapserver -createconfig
 export MS_URL = "http://127.0.0.1:8080" # set this according to your config
-export MS_KEY = ""  # set this according to your config
+export MS_KEY = "ZJoSpysiKGlYexof"  # set this according to your config
 cat >> /home/luanti/voxelibre.conf << EOF
 
 # Mapserver settings
