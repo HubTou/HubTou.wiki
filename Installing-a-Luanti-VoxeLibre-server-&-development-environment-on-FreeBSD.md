@@ -1,4 +1,4 @@
-# Installing a Luanti/VoxeLibre server & development environment on FreeBSD
+# Installing a Luanti/VoxeLibre server on FreeBSD
 
 ## Installing Luanti
 [Luanti](https://www.luanti.org/) is available from the FreeBSD ports collection under its former *minetest* name.
@@ -137,6 +137,9 @@ It enables the mapserver to show current players with their positions and curren
 # rm 3.1.tar.gz
 # mv mapserver_mod-3.1 mapserver_mod
 ```
+
+# Installing a Lua/Luanti development environment on FreeBSD
+🚧 TODO
 
 ---
 [Comments for this post](https://github.com/HubTou/HubTou/discussions/1)
