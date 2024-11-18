@@ -144,7 +144,7 @@ Then we initialize the server configuration:
 cd ~luanti
 cp /usr/local/etc/minetest.conf voxelibre.conf
 cat /usr/local/share/minetest/games/voxelibre/minetest.conf >> voxelibre.conf
-chown luanti ~luanti/minetest.conf
+chown luanti voxelibre.conf
 ```
 
 And we edit it to our liking.
@@ -214,6 +214,7 @@ cd $HOME
 nohup minetestserver --gameid voxelibre --config voxelibre.conf > ${LOGFILE} 2>&1 &
 echo $! > voxelibre.pid
 EOF
+
 cat > stopvl << EOF
 #!/bin/sh
 export HOME=/home/luanti
@@ -227,6 +228,7 @@ else
         echo "Luanti/VoxeLibre server doesn't seem to be running?"
 fi
 EOF
+
 chmod 755 startvl stopvl
 chown luanti:luanti startvl stopvl
 ```
@@ -263,6 +265,7 @@ ln -s /usr/local/share/minetest/games/voxelibre/tools/colors.txt .
 mapserver -createconfig
 export MS_URL = "http://127.0.0.1:8080" # set this according to your config
 export MS_KEY = "ZJoSpysiKGlYexof"  # set this according to your config
+
 cat >> /home/luanti/voxelibre.conf << EOF
 
 # Mapserver settings
@@ -280,6 +283,7 @@ You also need to put the final values for your server's IP address, port and aut
 Then let's create *startms* and *stopms* scripts in the HOME directory:
 ```Shell
 cd
+
 cat > startms << EOF
 #!/bin/sh
 export HOME=/home/luanti/.minetest/worlds/world
@@ -288,6 +292,7 @@ cd $HOME
 nohup mapserver > ${LOGFILE} 2>&1 &
 echo $! > mapserver.pid
 EOF
+
 cat > stopms << EOF
 #!/bin/sh
 export HOME=/home/luanti/.minetest/worlds/world
@@ -301,6 +306,7 @@ else
         echo "Minetest-Mapserver doesn't seem to be running?"
 fi
 EOF
+
 chmod 755 startms stopms
 chown luanti:luanti startms stopms
 ```
