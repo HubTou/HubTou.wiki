@@ -1,18 +1,18 @@
 # Installing a Luanti/VoxeLibre server on FreeBSD
 
 ## Installing Luanti
-[Luanti](https://www.luanti.org/) is available from the FreeBSD ports collection under its former *minetest* name.
+[Luanti](https://www.luanti.org/) (previously called *minetest*) is available from the FreeBSD ports collection.
 
 Unless noted otherwise, all the instructions provided are to be executed with *root* privileges.
 ```Shell
-pkg install minetest
-minetest --version
+pkg install luanti
+luanti --version
 ```
 
 The last command produces the following output:
 ```
-Minetest 5.9.1 (BSD)
-Using LuaJIT 2.1.1723681758 (OpenResty)
+Luanti 5.10.0 (BSD)
+Using LuaJIT 2.1.1728714540 (OpenResty)
 Built by Clang 18.1
 Running on FreeBSD/14.1 amd64
 BUILD_TYPE=Release
@@ -20,27 +20,25 @@ RUN_IN_PLACE=0
 USE_CURL=1
 USE_GETTEXT=1
 USE_SOUND=1
-STATIC_SHAREDIR="/usr/local/share/minetest"
+STATIC_SHAREDIR="/usr/local/share/luanti"
 STATIC_LOCALEDIR="/usr/local/share/locale"
 ```
-
-Version 5.10.0 is not yet available in the ports collection.
 
 ## Installing the VoxeLibre game
 [VoxeLibre](https://content.luanti.org/packages/Wuzzy/mineclone2/), the best Minecraft clone available, is not in the port collection.
 
-If you have a window manager on your FreeBSD system, just launch *minetest* and install *VoxeLibre* from the "content" tab.
+If you have a window manager on your FreeBSD system, just launch *luanti* and install *VoxeLibre* from the "content" tab.
 
 Otherwise, execute the following commands:
 ```Shell
-cd /usr/local/share/minetest/
+cd /usr/local/share/luanti/
 mkdir games
 cd games
 # fetch the latest available version from https://git.minetest.land/VoxeLibre/VoxeLibre/tags
 fetch https://git.minetest.land/VoxeLibre/VoxeLibre/archive/0.87.2.tar.gz
 tar vxzf 0.87.2.tar.gz
 rm 0.87.2.tar.gz
-minetest --gameid list
+luanti --gameid list
 ```
 
 The last command produces the following output:
@@ -54,7 +52,7 @@ voxelibre
 It goes beyond Minecraft compatibility and thus is optional.
 
 ```Shell
-cd /usr/local/share/minetest/
+cd /usr/local/share/luanti/
 mkdir mods
 cd mods
 fetch https://git.minetest.land/VoxeLibre/VoxeLibre-Plus/archive/master.tar.gz
@@ -109,7 +107,7 @@ go build
 install -o root -g wheel -m 755 mapserver /usr/local/bin
 mapserver -version
 ```
-Note that in order for VoxeLibre blocks to be correctly supported, you'll need to copy or link its colors.txt file (/usr/local/share/minetest/games/voxelibre/tools/colors.txt) in the same directory where the mapserver runs, that is to say your world folder (the one with the *world.mt* and *map.sqlite* files). But we'll see that later...
+Note that in order for VoxeLibre blocks to be correctly supported, you'll need to copy or link its colors.txt file (/usr/local/share/luanti/games/voxelibre/tools/colors.txt) in the same directory where the mapserver runs, that is to say your world folder (the one with the *world.mt* and *map.sqlite* files). But we'll see that later...
 
 ## Installing the mapserver mod
 The [Mapserver mod](https://github.com/minetest-mapserver/mapserver/blob/master/doc/mod.md) is the complementary mod for the minetest-mapserver tool.
@@ -120,7 +118,7 @@ It enables the mapserver to show current players with their positions and curren
 * Border: A border for cities or regions 
 
 ```Shell
-cd /usr/local/share/minetest/mods
+cd /usr/local/share/luanti/mods
 # fetch the latest available version from https://github.com/minetest-mapserver/mapserver_mod/tags
 fetch https://github.com/minetest-mapserver/mapserver_mod/archive/refs/tags/3.1.tar.gz
 tar vxzf 3.1.tar.gz
@@ -143,7 +141,7 @@ Then we initialize the server configuration:
 ```Shell
 cd ~luanti
 cp /usr/local/etc/minetest.conf voxelibre.conf
-cat /usr/local/share/minetest/games/voxelibre/minetest.conf >> voxelibre.conf
+cat /usr/local/share/luanti/games/voxelibre/minetest.conf >> voxelibre.conf
 chown luanti voxelibre.conf
 ```
 
@@ -159,11 +157,13 @@ Be peculiarly sure to set the following parameters in the Server section:
 
 ### Serverlist and MOTD
 
-#    Name of the server, to be displayed when players join and in the serverlist.
+#    Name of the server, to be displayed when players join and in the serverlist
+.
 #    type: string
-# server_name = Minetest server
+# server_name = Luanti server
 
-#    Description of server, to be displayed when players join and in the serverlist.
+#    Description of server, to be displayed when players join and in the serverl
+ist.
 #    type: string
 # server_description = mine here
 
@@ -178,6 +178,11 @@ Be peculiarly sure to set the following parameters in the Server section:
 #    Automatically report to the serverlist.
 #    type: bool
 # server_announce = false
+
+#    Send names of online players to the serverlist. If disabled only the player
+ count is revealed.
+#    type: bool
+# server_announce_send_players = true
 
 #    Announce to this serverlist.
 #    type: string
@@ -211,7 +216,7 @@ cat > startvl << EOF
 export HOME=/home/luanti
 export LOGFILE=/dev/null
 cd $HOME
-nohup minetestserver --gameid voxelibre --config voxelibre.conf > ${LOGFILE} 2>&1 &
+nohup luantiserver --gameid voxelibre --config voxelibre.conf > ${LOGFILE} 2>&1 &
 echo $! > voxelibre.pid
 EOF
 
