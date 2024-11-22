@@ -70,9 +70,11 @@ Il y a néanmoins un choix de [générateurs de terrains](https://wiki.minetest.
 
 Le générateur dit "v7" (c'est un nom, pas un numéro de version => ça n'implique pas qu'il est meilleur que les autres disponibles) qui est aujourd'hui celui par défaut dans Minetest a notamment l'inconvénient de générer des montagnes irréalistes (avec un look franchement venu d'un autre monde), quelques îles flottantes même quand on ne sélectionne pas l'option ad-hoc, et pas mal de falaises parfaitement droites.
 
-Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) ont l'air plus réalistes et il faut que je les essaie.
+Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) me semblent plus intéressants.
 
 Le générateur "carpathian" produit des terrains beaucoup plus réalistes, avec des montagnes assez élevées et escarpées (par endroits) et une absence quasi totale d'îles flottantes. Je ne lui ai pas vu de défauts à ce stade, hormis un qui semble partagé par tous les générateurs : la dissémination de portails du Nether et des coffres associés, qui peuvent perturber l'équilibre initial du jeu.
+
+Je n'ai pas encore essayé le générateur "valleys", mais je suis très intéressé par sa fonctionnalité d'eau qui coule dans une direction.
 
 #### La génération de cartes (mapgen) en lua
 Minetest, ici aussi, prévoit que l'on puisse proposer ses propres générateurs de cartes, dits *mapgens*.
