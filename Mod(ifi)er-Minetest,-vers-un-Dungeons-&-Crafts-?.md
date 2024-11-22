@@ -72,6 +72,8 @@ Le générateur dit "v7" (c'est un nom, pas un numéro de version => ça n'impli
 
 Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Generator_Evolution) ont l'air plus réalistes et il faut que je les essaie.
 
+Le générateur "carpathian" produit des terrains beaucoup plus réalistes, avec des montagnes assez élevées et escarpées (par endroits) et une absence quasi totale d'îles flottantes. Je ne lui ai pas vu de défauts à ce stade, hormis un qui semble partagé par tous les générateurs : la dissémination de portails du Nether et des coffres associés, qui peuvent perturber l'équilibre initial du jeu.
+
 #### La génération de cartes (mapgen) en lua
 Minetest, ici aussi, prévoit que l'on puisse proposer ses propres générateurs de cartes, dits *mapgens*.
 
@@ -91,10 +93,11 @@ Ici encore, cela existe déjà, bien que de façon plus expérimentale :
 * [Geo Mapgen](https://github.com/gaelysam/geo-mapgen)
 * [world2minetest](https://github.com/fyrk/world2minetest)
 
-Et il serait intéressant de pouvoir générer des routes entre les principaux points d'intérêt de la carte.
-
 #### La fourniture de points d'intérêt clés-en-main
 🚧 TODO
+
+#### The long and winding road...
+Il serait intéressant de pouvoir générer des routes entre les principaux points d'intérêt de la carte.
 
 ## Et les monstres dans tout ça ?
 🚧 TODO
