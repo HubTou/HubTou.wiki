@@ -74,7 +74,7 @@ Les [générateurs "valleys" et "carpathian"](https://wiki.minetest.net/Map_Gene
 
 Le générateur "carpathian" produit des terrains beaucoup plus réalistes, avec des montagnes assez élevées et escarpées (par endroits) et une absence quasi totale d'îles flottantes. Je ne lui ai pas vu de défauts à ce stade, hormis un qui semble partagé par tous les générateurs : la dissémination de portails du Nether et des coffres associés, qui peuvent perturber l'équilibre initial du jeu.
 
-Je n'ai pas encore essayé le générateur "valleys", mais je suis très intéressé par sa fonctionnalité d'eau qui coule dans une direction.
+Le générateur "valleys" est également plus réaliste. J'étais initialement assez emballé par sa fonctionnalité d'eau qui coule dans une direction, mais finalement ca ne m'a pas tant convaincu que cela à l'usage.
 
 #### La génération de cartes (mapgen) en lua
 Minetest, ici aussi, prévoit que l'on puisse proposer ses propres générateurs de cartes, dits *mapgens*.
@@ -96,13 +96,29 @@ Ici encore, cela existe déjà, bien que de façon plus expérimentale :
 * [world2minetest](https://github.com/fyrk/world2minetest)
 
 #### La fourniture de points d'intérêt clés-en-main
-🚧 TODO
+Qui dit carte dit points d'intérêts : villes, villages, châteaux et curiosités diverses.
+
+Ces choses sont généralement bien trop complexes pour être fournies sous forme de *schematics*, mais trop locales pour être fournies dans une carte d'ensemble.
+
+Il manque donc un mécanisme pour importer des cartes partielles pré-éditées et les "coller" proprement avec le terrain généré algorithmiquement autour.
+
+Et également un espace sur la base de données de contenus pour échanger ces cartes partielles plutôt que [via le forum](https://forum.luanti.org/viewforum.php?f=12), mais ce serait un excellent moyen d'impliquer la communauté Minetest avec ces contenus générés par les utilisateurs (UGC en V.O.).
 
 #### The long and winding road...
-Il serait intéressant de pouvoir générer des routes entre les principaux points d'intérêt de la carte.
+Ces points d'intérêt ne sont pas généralement pas isolés les uns des autres, mais reliés par des routes, des chemins, des ponts, des tunnels, pour permettre le passage des populations, du commerce ou des comnbattants.
 
-## Et les monstres dans tout ça ?
+Il serait donc intéressant de pouvoir générer des routes entre les principaux points d'intérêt de la carte.
+
+Quelques mods proposent cela : 
+* [pathv7 redo! (Mapgen V7 only)](https://content.luanti.org/packages/Emojiminetest/pathv7/), bien que, comme le nom l'indique, il ne fonctionne qu'avec le générateur de terrain "v7",
+* [Streetbuilder](https://content.luanti.org/packages/heger/streetbuilder/), peut-être un peu trop moderne pour ce que j'envisage.
+
+## Et les habitants et monstres dans tout ça ?
 🚧 TODO
+
+### Personnages non joueurs
+### Bandits
+### Monstres
 
 ---
 [Commentaires sur cet article](https://github.com/HubTou/HubTou/discussions/5)
