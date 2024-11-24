@@ -59,9 +59,9 @@ Au final, il vaut mieux que je refactorise mon code en deux mods séparés pour 
     * capacité de se téléporter sur la localisation d'une mort,
     * utilisation de coffres ("death chests") ou mécanismes similaires stockant l'inventaire du joueur au moment de son trépas.
 
-Le forum Minetest a une [section dédiée aux mods côté clients](https://forum.minetest.net/viewforum.php?f=53&sid=bd86016b88e682defcb0c7be810995eb), qui ne sont pas couverts dans le [livre du modding Minetest](https://rubenwardy.com/minetest_modding_book/en/index.html) et dont [l'API n'est pas encore stabilisée](https://wiki.minetest.net/Mods#Client-Side_Mods).
+La documentation sur l'[API de mods côté clients](https://github.com/minetest/minetest/blob/master/doc/client_lua_api.md) est disponible dans le code source de Minetest mais elle reste succincte et [l'API n'est pas encore stabilisée](https://wiki.minetest.net/Mods#Client-Side_Mods).
 
-Il y a enfin un exemple de mod côté client, le [mod preview](https://github.com/minetest/minetest/tree/master/clientmods/preview), dans le code source de Minetest. Pour l'instant c'est apparemment ce qui tient lieu de documentation de l'API...
+Le forum Minetest a également une [section dédiée aux mods côté clients](https://forum.minetest.net/viewforum.php?f=53&sid=bd86016b88e682defcb0c7be810995eb), qui ne sont pas couverts dans le [livre du modding Minetest](https://rubenwardy.com/minetest_modding_book/en/index.html), et il y a enfin un exemple de mod côté client, le [mod preview](https://github.com/minetest/minetest/tree/master/clientmods/preview), dans le code source de Minetest...
 
 ## La génération de cartes et les biomes associés
 Minetest a une chouette [API pour la génération du terrain et des biotopes associés](https://rubenwardy.com/minetest_modding_book/en/advmap/biomesdeco.html) (appelés "biomes" dans Minecraft et Minetest), mais les mécanismes disponibles ont quelques inconvénients pour le projet envisagé.
