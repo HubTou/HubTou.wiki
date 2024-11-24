@@ -105,7 +105,7 @@ Il manque donc un mécanisme pour importer des cartes partielles pré-éditées 
 Et également un espace sur la base de données de contenus pour échanger ces cartes partielles plutôt que [via le forum](https://forum.luanti.org/viewforum.php?f=12), mais ce serait un excellent moyen d'impliquer la communauté Minetest avec ces contenus générés par les utilisateurs (UGC en V.O.).
 
 #### The long and winding road...
-Ces points d'intérêt ne sont pas généralement pas isolés les uns des autres, mais reliés par des routes, des chemins, des ponts, des tunnels, pour permettre le passage des populations, du commerce ou des comnbattants.
+Ces points d'intérêt ne sont pas généralement pas isolés les uns des autres, mais reliés par des routes, des chemins, des ponts, des tunnels, pour permettre le passage des populations, du commerce ou des combattants.
 
 Il serait donc intéressant de pouvoir générer des routes entre les principaux points d'intérêt de la carte.
 
