@@ -116,8 +116,10 @@ Quelques mods proposent cela :
 ## Et les habitants et monstres dans tout ça ?
 🚧 TODO
 
+### Populations et factions
 ### Personnages non joueurs
 ### Bandits
+### Faune
 ### Monstres
 
 ---
