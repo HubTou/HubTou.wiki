@@ -18,7 +18,7 @@ enable_local_map_saving = true
 
 When you start playing on your servers, the map of the places you visit will now be saved into the *worlds/server_XXXXX_30000/map.sqlite* file.
 
-## 2. Use a mapping software
+## 2. Use a static mapping software
 
 For the sake of simplicity, I will not use [Minetest Mapserver](https://github.com/minetest-mapserver/mapserver) which I have already described in another post, but the simpler [Minetest Mapper](https://github.com/minetest/minetestmapper).
 
@@ -40,7 +40,7 @@ Then go into the directory where you have installed the Minetest Mapper and crea
 
 Adapt the paths (*C:\Games\Luanti*) to where you installed Luanti, and *XXXXX_30000* as above.
 
-A *colors.txt* file is also required. You'll get one that works correctly for VoxeLibre and Mineclonia games in the VoxeLibre game (thus the mineclone2 reference above as it was the former name of VoxeLibre).
+A *colors.txt* file is also required. You'll get one that works correctly for VoxeLibre and Mineclonia games in the VoxeLibre game (thus the mineclone2 reference above as it was the former name of VoxeLibre). If you don't want to install the whole game, you can just grab the [colors.txt](https://git.minetest.land/VoxeLibre/VoxeLibre/src/branch/master/tools/colors.txt) file from their source code repository. 
 
 Then run it once to test if it's functioning as intended.
 
@@ -49,7 +49,7 @@ You'll probably want to drag shortcuts to your generation script and generated i
 
 And, *voilà*, that's it!
 
-## 3. Next level
+## 3. Next level, use a dynamic mapping software
 If you want to have a map that automatically update, you'll have to use [Minetest Mapserver](https://github.com/minetest-mapserver/mapserver) and launch it every time you want to play on your favourite server... (in this case, please refer to my preceding article for installation and usage)
 
 ---
