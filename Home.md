@@ -5,6 +5,7 @@ A big part of them will probably be written in French. Use your favourite AI or 
 
 Use the [Discussions](https://github.com/HubTou/HubTou/discussions) link above to if you want to add your wisdom and insights to those contents.
 
+* 2024-12-14 🇬🇧 [Making a Luanti server local map](https://github.com/HubTou/HubTou/wiki/Making-a-Luanti-server-local-map)
 * 2024-11-17 🇬🇧 [Installing a Luanti/VoxeLibre server & development environment on FreeBSD](https://github.com/HubTou/HubTou/wiki/Installing-a-Luanti-VoxeLibre-server-&-development-environment-on-FreeBSD)
 * 2024-11-11 🇫🇷 [Mod(ifi)er Minetest, vers un Dungeons & Crafts ?](https://github.com/HubTou/HubTou/wiki/Mod(ifi)er-Minetest,-vers-un-Dungeons-&-Crafts-%3F) 🚧 
 * 2024-10-20 🇫🇷 [Minetest et VoxeLibre : un super clone de Minecraft et plus encore !](https://github.com/HubTou/HubTou/wiki/Minetest-et-VoxeLibre-:-un-super-clone-de-Minecraft-et-plus-encore-!)
