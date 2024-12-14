@@ -25,7 +25,7 @@ STATIC_LOCALEDIR="/usr/local/share/locale"
 ```
 
 ## Installing the VoxeLibre game
-[VoxeLibre](https://content.luanti.org/packages/Wuzzy/mineclone2/), the best Minecraft clone available, is not in the port collection.
+[VoxeLibre](https://content.luanti.org/packages/Wuzzy/mineclone2/), one of the best Minecraft clone available, is not in the port collection.
 
 If you have a window manager on your FreeBSD system, just launch *luanti* and install *VoxeLibre* from the "content" tab.
 
