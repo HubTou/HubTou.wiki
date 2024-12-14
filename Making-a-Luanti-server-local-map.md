@@ -26,7 +26,7 @@ For the sake of simplicity, I will not use [Minetest Mapserver](https://github.c
 Install the binary provided with the [latest release](https://github.com/minetest/minetestmapper/releases) available.
 
 ### 2.2. Make a configuration file for your favourite server 
-Then, as its required by this software, create a fake *world.mt* file in your *worlds/server_**XXXXX_30000**/* directory with the following content:
+Then, as it's required by this software, create a fake *world.mt* file in your *worlds/server_**XXXXX_30000**/* directory with the following content:
 ```
 backend = sqlite3
 ```
