@@ -49,7 +49,7 @@ You'll probably want to drag shortcuts to your generation script and generated i
 
 And, *voilà*, that's it!
 
-Here's an [example of map](https://www.frbsd.org/xch/pavot.png) generated on my main server.
+Here's an [example of map](https://www.frbsd.org/xch/pavot.png) generated on [my main server](https://pavot.ca/mine/).
 
 ## 3. Next level, use a dynamic mapping software
 If you want to have a map that automatically update, you'll have to use [Minetest Mapserver](https://github.com/minetest-mapserver/mapserver) and launch it every time you want to play on your favourite server... (in this case, please refer to my preceding article for installation and usage)
