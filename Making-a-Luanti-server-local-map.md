@@ -52,5 +52,38 @@ And, *voilà*, that's it!
 ## 3. Next level, use a dynamic mapping software
 If you want to have a map that automatically update, you'll have to use [Minetest Mapserver](https://github.com/minetest-mapserver/mapserver) and launch it every time you want to play on your favourite server... (in this case, please refer to my preceding article for installation and usage)
 
+### 3.1. Install Minetest Mapserver
+Install the binary provided with the [latest release](https://github.com/minetest-mapserver/mapserver/releases) available.
+
+### 3.2. Generate a configuration file for your favourite server
+Get into your *mapserver* install directory, launch a terminal window here, then type:
+```bat
+.\mapserver -createconfig
+```
+
+Then edit the newly generated *mapserver.json* file and edit the following line like this:
+```
+"worldpath": "C:/Games/Luanti/worlds/server_XXXXX_30000",
+```
+Adapt the paths (*C:\Games\Luanti*) to where you installed Luanti, and *XXXXX_30000* as above.
+
+:warning: Be sure to use *slashes* instead of *backslashes*!
+
+### 3.3. Copy the colors.txt file used by the game in your favourite server
+For example, for VoxeLibre:
+```bat
+copy C:\Games\Luanti\games\mineclone2\tools\colors.txt .
+```
+
+### 3.4. Launch the mapserver
+Just type ".\mapserver", click on its icon or on a shortcut you made in a convenient place.
+
+The first run can be a bit long because the "Initial rendering" will take place.
+
+### 3.5. Enjoy your dynamic map
+Just point your favourite browser to [http://127.0.0.1:8080/](http://127.0.0.1:8080/) if you haven't changed these parameters in the mapserver configuration.
+
+And connect to your favourite server with your Luanti client.
+
 ---
 [Comments for this post](https://github.com/HubTou/HubTou/discussions/6)
