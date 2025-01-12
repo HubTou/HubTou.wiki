@@ -274,7 +274,7 @@ export MS_KEY = "ZJoSpysiKGlYexof"  # set this according to your config
 cat >> /home/luanti/voxelibre.conf << EOF
 
 # Mapserver settings
-secure.http_mods = mapserver
+secure.http_mods = mapserver_mod
 mapserver.url = ${MS_URL}
 mapserver.key = ${MS_KEY}
 mapserver.enable_crafting = true
