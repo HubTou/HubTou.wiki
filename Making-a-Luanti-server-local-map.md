@@ -111,7 +111,7 @@ Just type ".\mapserver", click on its icon or on a shortcut you made in a conven
 The first run can be a bit long because the "Initial rendering" will take place.
 
 ### 3.5. Enjoy your dynamic map
-Just point your favourite browser to [http://127.0.0.1:8080/](http://127.0.0.1:8080/) if you haven't changed these parameters in the mapserver configuration.
+Just point your favourite browser to [http://localhost:8080/](http://localhost:8080/) if you haven't changed these parameters in the mapserver configuration.
 
 And connect to your favourite server with your Luanti client.
 
