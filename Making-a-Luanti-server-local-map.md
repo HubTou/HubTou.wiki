@@ -71,6 +71,34 @@ Adapt the paths (*C:\Games\Luanti*) to where you installed Luanti, and *XXXXX_30
 
 :warning: Be sure to use *slashes* instead of *backslashes*!
 
+If you want Nether and End maps too, modify the layers section like this:
+
+```
+	"layers": [
+		{
+			"id": 0,
+			"name": "Ground",
+			"from": -1,
+			"to": 15
+		},
+		{
+			"id": 1,
+			"name": "Nether",
+			"from": -1815,
+			"to": -1811
+		},
+		{
+			"id": 2,
+			"name": "End",
+			"from": -1695,
+			"to": -1685
+		}
+	],
+```
+The values are expressed in mapblocks (1 mapblock = 16x16x16 nodes).
+
+For VoxelLibre, the structure of the world is described [here](https://git.minetest.land/VoxeLibre/VoxeLibre/wiki/World-structure%3A-positions%2C-boundaries%2C-blocks%2C-chunks%2C-dimensions%2C-barriers-and-the-void).
+
 ### 3.3. Copy the colors.txt file used by the game in your favourite server
 For example, for VoxeLibre:
 ```bat
