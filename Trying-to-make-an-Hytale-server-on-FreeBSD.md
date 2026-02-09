@@ -851,7 +851,7 @@ Expiry: 00:59:30 remaining
 Certificate: ugjfiRgQ6kD-2Rb2...
 ```
 
-It works, the server is launched! Thanks PaddyMac!
+It works, the server is launched!
 
 Now let's see if I can connect into it? (it didn't work with netty 4.2.10)
 
@@ -1087,7 +1087,9 @@ java.lang.Throwable
 [2026/02/09 22:31:01   WARN] [UpdateLocationSystems] Entity has moved into a chunk that isn't currently loaded! 39, 10, com.hypixel.hytale.server.core.modules.entity.component.TransformComponent@39554cea
 ```
 
-Now let's test the server a little bit and explore the mods available...
+It works, it's possible to connect/disconnect from the server. Thanks PaddyMac!
+
+Now time to test the server a little bit and explore the mods available...
 
 ---
 [Comments for this post](https://github.com/HubTou/HubTou/discussions/7)
