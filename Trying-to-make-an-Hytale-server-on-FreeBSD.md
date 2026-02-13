@@ -1089,7 +1089,7 @@ java.lang.Throwable
 
 It works, it's possible to connect/disconnect from the server. Thanks PaddyMac!
 
-Now time to test the server a little bit and explore the mods available...
+Now time to test the server a little bit and explore the [mods available](https://www.curseforge.com/hytale)...
 
 ---
 [Comments for this post](https://github.com/HubTou/HubTou/discussions/7)
