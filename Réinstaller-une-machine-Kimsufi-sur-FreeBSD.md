@@ -12,12 +12,14 @@ Le temps a passé et cette installation FreeBSD, montée entre temps en version 
 
 Lors de la mise à jour en version 15.x, le serveur n'a plus redémarré et le mode rescue BSD, toujours en FreeBSD 11, ne fonctionnait plus lui non plus.
 
-J'ai pu récupérer mes fichiers les plus récents en montant mes systèmes de fichiers UFS (non je n'utilise toujours pas ZFS) depuis Linux, mais cet OS ne propose qu'un mode en lecture seule : 
+J'ai pu récupérer mes fichiers les plus récents en montant mes systèmes de fichiers [UFS](https://man.freebsd.org/cgi/man.cgi?query=ffs&sektion=4) (non je n'utilise toujours pas ZFS) depuis Linux, mais cet OS ne propose qu'un mode en lecture seule : 
 ```bash
 # modprobe ufs
 # mkdir /ufs
 # mount -t ufs -o ufstype=ufs2,ro /dev/sda3 /ufs # rw doesn't work
 ```
 
+J'ai donc décidé de réinstaller complètement mon serveur.
+La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode classique à base de [Qemu et VNC](https://cryptohaz.medium.com/installing-a-custom-operating-system-on-a-server-using-qemu-b1cb76db51d4), comme sur mes machines Kimsufi suivantes, mais j'ai décidé de revenir à ma propre méthode [Virtual-to-Remote-Physical (V2RP)](https://frbsd.org/fr/dedibsd/index.html), mise au point à l'époque de mon sytème de cloudware HeV en 2009.
 
 
