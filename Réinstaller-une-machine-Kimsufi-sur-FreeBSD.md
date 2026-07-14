@@ -26,7 +26,7 @@ La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode 
 Le principe est simple et confortable, bien qu'assez long.
 Il consiste : 
 * à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
-  * en utilisant exactement la même taille de disque dur
+  * en utilisant exactement la même taille de disque dur (dans le temps je faisais ça avec une image disque minimaliste, genre 16 Go, que j'agrandissais ensuite, mais j'ai eu des difficultés avec ça cette année).
   * en faisant toutes les configurations souhaitées en mode interactif (super cool !). Personnellement je me suis contenté de régler : 
     * /boot/loader.conf
     * /etc/rc.conf
@@ -49,4 +49,28 @@ Il consiste :
 * puis à démarrer la machine à réinstaller en mode rescue Linux (le seul qui fonctionne actuellement, et encore, nécessitant une intervention du support à chaque utilisation dans mon cas !)
 * et à replaquer cette image sur le disque dur : 
   ```sh
+Linux rescue12-customer-eu 6.12.57-mod-std #4361175 SMP PREEMPT_DYNAMIC Tue Jun                                                                                                                                                                                                                                               9 15:20:02 UTC 2026 x86_64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+
+root@rescue12-customer-eu (MA_MACHINE) ~ # cd /tmp
+
+root@rescue12-customer-eu (MA_MACHINE) /tmp # wget https://MON_SERVEUR_WEB/kimsufi.raw.xz
+--2026-07-14 05:14:52--  https://MON_SERVEUR_WEB/kimsufi.raw.xz
+Resolving MON_SERVEUR_WEB (MON_SERVEUR_WEB)... MON_IP
+Connecting to MON_SERVEUR_WEB (MON_SERVEUR_WEB)|MON_IP|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 713457292 (680M) [application/x-xz]
+Saving to: ‘kimsufi.raw.xz’
+
+kimsufi.raw.xz                                                                100%[====================================================================================================================================================================================================>] 680.41M  5.02MB/s    in 2m 7s
+
+2026-07-14 05:17:00 (5.37 MB/s) - ‘kimsufi.raw.xz’ saved [713457292/713457292]
+
+root@rescue12-customer-eu (MA_MACHINE) /tmp # xzcat kimsufi.raw.xz | dd of=/dev/sda bs=1M
   ```
