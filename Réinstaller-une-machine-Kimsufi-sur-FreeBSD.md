@@ -1,0 +1,1 @@
+Il y a quelques années, j'ai loué chez [Kimsufi](https://www.kimsufi.com/fr/) (l'annexe low cost d'OVH) un second serveur pour faire mes backups
