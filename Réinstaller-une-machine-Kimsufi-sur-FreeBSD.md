@@ -34,3 +34,9 @@ Il consiste :
   cd 'C:\Program Files\Oracle\VirtualBox\'
   .\VBoxManage.exe internalcommands converttoraw D:\VM\kimsufi\kimsufi.vdi D:\kimsufi.raw
   ```
+* à compresser cette image : 
+  ```cmd
+  'C:\Program Files\7-Zip\7z.exe a -txz D:\kimsufi.raw.xz D:\kimsufi.raw'
+  ```
+* à l'uploader sur un serveur Web ou un service de partage de fichiers (un petit coup de [FileZilla](https://filezilla-project.org/) pour ce qui me concerne);
+* puis à démarrer la machine à réinstaller en mode rescue Linux (le seul qui fonctionne actuellement, et encore, nécessitant une intervention du support à chaque utilisation dans mon cas !).
