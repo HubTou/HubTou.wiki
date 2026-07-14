@@ -5,7 +5,7 @@ Tout ce que je voulais, c'était une machine avec le plus de stockage pour le pr
 Le meilleur compromis que j'ai trouvé à l'époque c'était une machine "KS-3 - Atom N2800 - 4GB DDR3 1066 MHz - 2To SATA" à 9,99 €/mois (depuis le prix minimum, mais aussi les configs, sont bien montés...).
 
 L'inconvénient chez Kimsufi c'est qu'ils ne proposent pas de méthode directe (type ILO/[IDRAC](https://www.scaleway.com/en/docs/dedibox-kvm-over-ip/how-to/dell-idrac6/) comme chez [Scaleway Dedibox](https://www.scaleway.com/fr/dedibox/) ou [IPMI avec applet Java](https://support.us.ovhcloud.com/hc/en-us/articles/360007816120-How-to-use-the-IPMI-console-with-a-dedicated-server) comme chez OVH) pour installer son OS favori.
-A l'époque, toutefois, ils proposaient une image d'installation sous FreeBSD 11, ainsi qu'un mode rescue sous cet OS, qui permettait de refaire une installation "pure" par dessus leur image, et c'est donc ce que j'avais utilisé.
+A l'époque, toutefois, ils proposaient une image d'installation sous [FreeBSD](https://www.freebsd.org/) 11, ainsi qu'un mode rescue sous cet OS, qui permettait de refaire une installation "pure" par dessus leur image, et c'est donc ce que j'avais utilisé.
 
 ## Badaboum !
 Le temps a passé et cette installation FreeBSD, montée entre temps en version 14.3, avait atteint sa [date de fin de support](https://www.freebsd.org/releases/).
@@ -20,6 +20,13 @@ J'ai pu récupérer mes fichiers les plus récents en montant mes systèmes de f
 ```
 
 J'ai donc décidé de réinstaller complètement mon serveur.
-La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode classique à base de [Qemu et VNC](https://cryptohaz.medium.com/installing-a-custom-operating-system-on-a-server-using-qemu-b1cb76db51d4), comme sur mes machines Kimsufi suivantes, mais j'ai décidé de revenir à ma propre méthode [Virtual-to-Remote-Physical (V2RP)](https://frbsd.org/fr/dedibsd/index.html), mise au point à l'époque de mon sytème de cloudware HeV en 2009.
+La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode classique à base de [Qemu et VNC](https://cryptohaz.medium.com/installing-a-custom-operating-system-on-a-server-using-qemu-b1cb76db51d4), comme sur mes machines Kimsufi suivantes, mais j'ai décidé de revenir à ma propre méthode [Virtual-to-Remote-Physical (V2RP)](https://frbsd.org/fr/dedibsd/index.html), mise au point à l'époque de mon système de [cloudware HeV](https://web.archive.org/web/20131228145350/http://www.projet-hev.org/fr/) en 2009.
 
+## V2RP
+Le principe est simple et confortable, bien qu'assez long.
+Il consiste : 
+* à installer le FreeBSD le plus récent (version 15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
+  * en utilisant exactement la même taille de disque dur
+  * en faisant toutes les configirations souhaitées en mode interactif
+  * puis avant l'ultime [shutdown](https://man.freebsd.org/cgi/man.cgi?query=shutdown&apropos=0&sektion=8&manpath=FreeBSD+15.1-RELEASE+and+Ports.quarterly&format=html) à configurer la carte et l'adressage réseau de la machine cible.
 
