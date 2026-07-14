@@ -91,4 +91,7 @@ kimsufi.raw.xz                                                                10
 2026-07-14 05:17:00 (5.37 MB/s) - ‘kimsufi.raw.xz’ saved [713457292/713457292]
 
 root@rescue12-customer-eu (MA_MACHINE) /tmp # xzcat kimsufi.raw.xz | dd of=/dev/sda bs=1M
+0+239373067 records in
+0+239373067 records out
+2000398843904 bytes (2.0 TB, 1.8 TiB) copied, 23858.2 s, 83.8 MB/s
 ```
