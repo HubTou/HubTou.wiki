@@ -27,7 +27,13 @@ Le principe est simple et confortable, bien qu'assez long.
 Il consiste : 
 * à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
   * en utilisant exactement la même taille de disque dur
-  * en faisant toutes les configirations souhaitées en mode interactif
+  * en faisant toutes les configurations souhaitées en mode interactif (super cool !). Personnellement je me suis contenté de régler : 
+    * /boot/loader.conf
+    * /etc/rc.conf
+    * /etc/resolv.conf
+    * /etc/ttys
+    * /etc/ssh/sshd_config
+    * et de définir mes moyens d'authentification SSH
   * puis avant l'ultime [shutdown](https://man.freebsd.org/cgi/man.cgi?query=shutdown&apropos=0&sektion=8&manpath=FreeBSD+15.1-RELEASE+and+Ports.quarterly&format=html) à configurer la carte et l'adressage réseau de la machine cible.
 * à convertir l'image du disque dur virtuel en image brute ("raw") à l'aide d'une commande cachée de VirtualBox : 
   ```cmd
