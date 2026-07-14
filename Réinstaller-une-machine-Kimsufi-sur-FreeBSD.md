@@ -1,1 +1,14 @@
-Il y a quelques années, j'ai loué chez [Kimsufi](https://www.kimsufi.com/fr/) (l'annexe low cost d'OVH) un second serveur pour faire mes backups
+## Genèse
+Il y a quelques années, j'ai loué chez [Kimsufi](https://www.kimsufi.com/fr/) (l'annexe low cost d'[OVH](https://www.ovhcloud.com/fr/)) un second serveur pour faire mes backups.
+
+Tout ce que je voulais c'était une machine avec le plus de stockage pour le prix le plus bas.
+Le meilleur compromis que j'ai trouvé à l'époque c'était une machine "KS-3 - Atom N2800 - 4GB DDR3 1066 MHz - 2To SATA" à 9,99 €/mois (depuis le prix minimum, mais aussi les configs, sont bien montés...).
+
+L'inconvénient chez Kimsufi c'est qu'ils ne proposent pas de méthode directe (type ILO/IDRAC comme chez [Scaleway Dedibox](https://www.scaleway.com/fr/dedibox/) ou [[IPMI avec applet Java](https://support.us.ovhcloud.com/hc/en-us/articles/360007816120-How-to-use-the-IPMI-console-with-a-dedicated-server) comme chez OVH) pour installer son OS favori.
+A l'époque, toutefois, ils proposaient une image d'installation sous FreeBSD 11, ainsi qu'un mode rescue sous cet OS, qui permettait de refaire une installation "pure" par dessus leur image.
+
+## Badaboum !
+Le temps a passé et cette installation FreeBSD, montée entre temps en version 14.3, avait atteint sa date de fin de support.
+
+Lors de la mise à jour en version 15.x, le serveur n'a plus redémarré et le mode rescue BSD, toujours en FreeBSD 11, ne fonctionnait plus lui non plus.
+
