@@ -5,6 +5,7 @@ A big part of them will probably be written in French. Use your favourite AI or 
 
 Use the [Discussions](https://github.com/HubTou/HubTou/discussions) link above to if you want to add your wisdom and insights to those contents.
 
+* 2026-07-14 🇫🇷 [Réinstaller une machine Kimsufi sur FreeBSD](https://github.com/HubTou/HubTou/wiki/R%C3%A9installer-une-machine-Kimsufi-sur-FreeBSD)
 * 2026-02-19 🇬🇧 [Modifying Hytale for FreeBSD](https://github.com/HubTou/HubTou/wiki/Modifying-Hytale-for-FreeBSD)
 * 2026-02-09 🇬🇧 [Trying to make an Hytale server on FreeBSD](https://github.com/HubTou/HubTou/wiki/Trying-to-make-an-Hytale-server-on-FreeBSD)
 * 2024-12-14 🇬🇧 [Making a Luanti server local map](https://github.com/HubTou/HubTou/wiki/Making-a-Luanti-server-local-map)
