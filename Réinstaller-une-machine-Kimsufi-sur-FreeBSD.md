@@ -26,7 +26,22 @@ La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode 
 Le principe est simple et confortable, bien qu'assez long.
 Il consiste : 
 * à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
-  * en utilisant exactement la même taille de disque dur (dans le temps je faisais ça avec une image disque minimaliste, genre 16 Go, que j'agrandissais ensuite, mais j'ai eu des difficultés avec ça cette année).
+  * en utilisant exactement la même taille de disque dur (dans le temps je faisais ça avec une image disque minimaliste, genre 16 Go, que j'agrandissais ensuite, mais j'ai eu des difficultés avec ça cette année). Pour le trouver un petit coup de fdisk en mode rescue (ce qui m'intéresse c'est le nombre de secteurs pour avoir la taille précise du disque) : 
+```sh
+# fdisk -l /dev/sda
+Disk /dev/sda: 1.82 TiB, 2000398934016 bytes, 3907029168 sectors
+Disk model: HGST HUS726020AL
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: BBD0AC49-B170-11EA-AD39-00224D7C45A5
+
+Device       Start        End    Sectors  Size Type
+/dev/sda1       40       1063       1024  512K FreeBSD boot
+/dev/sda2     1064    8389671    8388608    4G FreeBSD swap
+/dev/sda3  8389672 3907029127 3898639456  1.8T FreeBSD UFS
+```
   * en faisant toutes les configurations souhaitées en mode interactif (super cool !). Personnellement je me suis contenté de régler : 
     * /boot/loader.conf
     * /etc/rc.conf
