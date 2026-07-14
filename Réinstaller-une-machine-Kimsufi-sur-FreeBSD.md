@@ -25,8 +25,11 @@ La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode 
 ## V2RP
 Le principe est simple et confortable, bien qu'assez long.
 Il consiste : 
-* à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
-  * en utilisant exactement la même taille de disque dur (dans le temps je faisais ça avec une image disque minimaliste, genre 16 Go, que j'agrandissais ensuite, mais j'ai eu des difficultés avec ça cette année). Pour le trouver un petit coup de fdisk en mode rescue (ce qui m'intéresse c'est le nombre de secteurs pour avoir la taille précise du disque) : 
+* à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) :
+  * ![paramètres FreeBSD VirtualBox](https://frbsd.org/img/config_virtualbox_kimsufi.png) 
+  * en utilisant exactement la même taille de disque dur (dans le temps je faisais ça avec une image disque minimaliste, genre 16 Go, que j'agrandissais ensuite, mais j'ai eu des difficultés avec ça cette année) : 
+    * ![paramètres disque dur VirtualBox ](https://frbsd.org/img/config_virtualbox_kimsufi_dd.png)
+    * Pour le trouver un petit coup de fdisk en mode rescue (ce qui m'intéresse c'est le nombre de secteurs pour avoir la taille précise du disque) : 
 ```sh
 # fdisk -l /dev/sda
 Disk /dev/sda: 1.82 TiB, 2000398934016 bytes, 3907029168 sectors
