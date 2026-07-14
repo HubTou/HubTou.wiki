@@ -48,7 +48,7 @@ Il consiste :
 * à l'uploader sur un serveur Web ou un service de partage de fichiers (un petit coup de [FileZilla](https://filezilla-project.org/) pour ce qui me concerne);
 * puis à démarrer la machine à réinstaller en mode rescue Linux (le seul qui fonctionne actuellement, et encore, nécessitant une intervention du support à chaque utilisation dans mon cas !)
 * et à replaquer cette image sur le disque dur : 
-  ```sh
+```sh
 Linux rescue12-customer-eu 6.12.57-mod-std #4361175 SMP PREEMPT_DYNAMIC Tue Jun                                                                                                                                                                                                                                               9 15:20:02 UTC 2026 x86_64
 
 The programs included with the Debian GNU/Linux system are free software;
@@ -73,4 +73,4 @@ kimsufi.raw.xz                                                                10
 2026-07-14 05:17:00 (5.37 MB/s) - ‘kimsufi.raw.xz’ saved [713457292/713457292]
 
 root@rescue12-customer-eu (MA_MACHINE) /tmp # xzcat kimsufi.raw.xz | dd of=/dev/sda bs=1M
-  ```
+```
