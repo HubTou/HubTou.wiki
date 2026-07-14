@@ -34,6 +34,7 @@ Il consiste :
     * /etc/ttys
     * /etc/ssh/sshd_config
     * et de définir mes moyens d'authentification SSH
+    * pour  le reste j'attends d'être sur le système cible pour finir la configuration...
   * puis avant l'ultime [shutdown](https://man.freebsd.org/cgi/man.cgi?query=shutdown&apropos=0&sektion=8&manpath=FreeBSD+15.1-RELEASE+and+Ports.quarterly&format=html) à configurer la carte et l'adressage réseau de la machine cible.
 * à convertir l'image du disque dur virtuel en image brute ("raw") à l'aide d'une commande cachée de VirtualBox : 
   ```cmd
@@ -45,4 +46,7 @@ Il consiste :
   'C:\Program Files\7-Zip\7z.exe a -txz D:\kimsufi.raw.xz D:\kimsufi.raw'
   ```
 * à l'uploader sur un serveur Web ou un service de partage de fichiers (un petit coup de [FileZilla](https://filezilla-project.org/) pour ce qui me concerne);
-* puis à démarrer la machine à réinstaller en mode rescue Linux (le seul qui fonctionne actuellement, et encore, nécessitant une intervention du support à chaque utilisation dans mon cas !).
+* puis à démarrer la machine à réinstaller en mode rescue Linux (le seul qui fonctionne actuellement, et encore, nécessitant une intervention du support à chaque utilisation dans mon cas !)
+* et à replaquer cette image sur le disque dur : 
+  ```sh
+  ```
