@@ -13,7 +13,7 @@ Le temps a passé et cette installation FreeBSD, montée entre temps en version 
 Lors de la mise à jour en version 15.x, le serveur n'a plus redémarré et le mode rescue BSD, toujours en FreeBSD 11, ne fonctionnait plus lui non plus.
 
 J'ai pu récupérer mes fichiers les plus récents en montant mes systèmes de fichiers [UFS](https://man.freebsd.org/cgi/man.cgi?query=ffs&sektion=4) (non je n'utilise toujours pas ZFS) depuis Linux, mais cet OS ne propose qu'un mode en lecture seule : 
-```bash
+```sh
 # modprobe ufs
 # mkdir /ufs
 # mount -t ufs -o ufstype=ufs2,ro /dev/sda3 /ufs # rw doesn't work
@@ -25,8 +25,12 @@ La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode 
 ## V2RP
 Le principe est simple et confortable, bien qu'assez long.
 Il consiste : 
-* à installer le FreeBSD le plus récent (version 15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
+* à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) : 
   * en utilisant exactement la même taille de disque dur
   * en faisant toutes les configirations souhaitées en mode interactif
   * puis avant l'ultime [shutdown](https://man.freebsd.org/cgi/man.cgi?query=shutdown&apropos=0&sektion=8&manpath=FreeBSD+15.1-RELEASE+and+Ports.quarterly&format=html) à configurer la carte et l'adressage réseau de la machine cible.
-
+* à convertir l'image du disque dur virtuel en image brute ("raw") à l'aide d'une commande cachée de VirtualBox : 
+  ```cmd
+  cd 'C:\Program Files\Oracle\VirtualBox\'
+  .\VBoxManage.exe internalcommands converttoraw D:\VM\kimsufi\kimsufi.vdi D:\kimsufi.raw
+  ```
