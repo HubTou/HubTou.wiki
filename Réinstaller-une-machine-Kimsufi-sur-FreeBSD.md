@@ -159,3 +159,23 @@ devfs                 1       0          1     0%       0         0     -   /dev
 ```
 
 Je peux maintenant poursuivre tranquillement la configuration de mon système...
+
+## Epilogue
+
+Je me suis finalement aperçu que ce problème de corruption de la copie secondaire de l'en-tête GPT, qui m'empêchait de démarrer avec une image disque minimaliste (16 Go suffisaient) et de l'agrandir ensuite, pouvait en fait se régler assez facilement, la commande suivante fonctionnant en mode multi-utilisateurs et avec les différents *file systems* montés : 
+
+```sh
+root@arche6:~ [1] gpart recover ada0
+ada0 recovered
+
+root@arche6:~ [2] gpart show
+=>        40  3907029088  ada0  GPT  (1.8T)
+          40        1024     1  freebsd-boot  (512K)
+        1064    16777216     2  freebsd-swap  (8.0G)
+    16778280  3890216960     3  freebsd-ufs  (1.8T)
+  3906995240       33888        - free -  (17M)
+```
+
+Ceci permet de récupérer les secteurs manquants (1 Mo seulement dans cet exemple), mais surtout de pouvoir ensuite utiliser la commande [growfs](https://man.freebsd.org/cgi/man.cgi?query=growfs&manpath=FreeBSD+9.0-RELEASE) pour agrandir le *file system* racine.
+
+Cela supprime la lenteur de cette méthode, son inconvénient principal, et en fait certainement la meilleure option pour installer un Unix doté de growfs ou de son équivalent !
