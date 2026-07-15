@@ -23,7 +23,7 @@ J'ai donc décidé de réinstaller complètement mon serveur.
 La méthode initiale n'étant plus disponible, j'aurais pu utiliser la méthode classique à base de [Qemu et VNC](https://cryptohaz.medium.com/installing-a-custom-operating-system-on-a-server-using-qemu-b1cb76db51d4), comme sur mes machines Kimsufi suivantes, mais j'ai décidé de revenir à ma propre méthode [Virtual-to-Remote-Physical (V2RP)](https://frbsd.org/fr/dedibsd/index.html), mise au point à l'époque de mon système de [cloudware HeV](https://web.archive.org/web/20131228145350/http://www.projet-hev.org/fr/) en 2009.
 
 ## V2RP
-Le principe est simple et confortable, bien qu'assez long.
+Le principe est simple et confortable, bien qu'assez long (mais lisez moi jusqu'à la fin pour voir comment supprimer cet inconvénient !).
 Il consiste : 
 * à installer le FreeBSD le plus récent (15.1 à l'heure où j'écris ces lignes) dans une machine virtuelle sous [VirtualBox](https://www.virtualbox.org/) :
   * ![paramètres FreeBSD VirtualBox](https://frbsd.org/img/config_virtualbox_kimsufi.png) 
