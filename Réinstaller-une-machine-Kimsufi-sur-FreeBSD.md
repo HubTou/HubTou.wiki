@@ -4,7 +4,7 @@ Il y a quelques années, j'ai loué chez [Kimsufi](https://www.kimsufi.com/fr/) 
 Tout ce que je voulais, c'était une machine avec le plus de stockage pour le prix le plus bas.
 Le meilleur compromis que j'ai trouvé à l'époque c'était une machine "KS-3 - Atom N2800 - 4GB DDR3 1066 MHz - 2To SATA" à 9,99 €/mois (depuis le prix minimum, mais aussi les configs, sont bien montés...).
 
-L'inconvénient chez Kimsufi c'est qu'ils ne proposent pas de méthode directe (type ILO/[IDRAC](https://www.scaleway.com/en/docs/dedibox-kvm-over-ip/how-to/dell-idrac6/) comme chez [Scaleway Dedibox](https://www.scaleway.com/fr/dedibox/) ou [IPMI avec applet Java](https://support.us.ovhcloud.com/hc/en-us/articles/360007816120-How-to-use-the-IPMI-console-with-a-dedicated-server) comme chez OVH) pour installer son OS favori.
+L'inconvénient chez Kimsufi c'est qu'ils ne proposent pas de méthode directe  pour installer son OS favori (type ILO/[IDRAC](https://www.scaleway.com/en/docs/dedibox-kvm-over-ip/how-to/dell-idrac6/) comme chez [Scaleway Dedibox](https://www.scaleway.com/fr/dedibox/) ou [IPMI avec applet Java](https://support.us.ovhcloud.com/hc/en-us/articles/360007816120-How-to-use-the-IPMI-console-with-a-dedicated-server) comme chez OVH).
 A l'époque, toutefois, ils proposaient une image d'installation sous [FreeBSD](https://www.freebsd.org/) 11, ainsi qu'un mode rescue sous cet OS, qui permettait de refaire une installation "pure" par dessus leur image, et c'est donc ce que j'avais utilisé.
 
 ## Badaboum !
